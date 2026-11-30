@@ -9,7 +9,7 @@
    windows (7 days, 30 days, year to date, all time). Revenue in USD for each is the capture share times
    gross fees (its own fee series); it is compared with what the wallets received over the same window.
 
-NEAR answered on 2026-11-30 (after the hackathon): the 1 pip in intents.near's fee view is only the protocol-level fee;
+NEAR answered on 2026-11-30, by email from the NEAR Intents team (after the hackathon): the 1 pip in intents.near's fee view is only the protocol-level fee;
 confidential intents carry a separate fee layer, paid to dedicated recipient accounts (not to buybacks.multisignature.near),
 at rates that vary by route (for example 20 bps for the admin recipient, 1 bp on multichain and stable pairs), and those
 fees sit in the recipients' confidential balances until their operator moves them. This module checks the measured rates
