@@ -172,10 +172,12 @@ def fetch_account_history(account: str, kind: str = "txns", per_page: int = 25, 
     With `known` (the last snapshot), only pages newer than it are fetched, newest first, and the
     new rows are appended: a daily refresh needs a few calls instead of the whole history.
     """
-    seen = {_row_key(r) for r in known} if known else None
+    # NearBlocks v1 only serves order=desc since its v3 switch (2026-11-22). An empty snapshot (a wallet with no token
+    # transfers yet) is still a snapshot: walk it newest first like any other, never fall back to asc.
+    seen = {_row_key(r) for r in known} if known is not None else None
     rows, cursor = [], None
     for _ in range(max_pages):
-        params = {"per_page": per_page, "order": "desc" if seen else "asc"}
+        params = {"per_page": per_page, "order": "desc"}
         if cursor:
             params["cursor"] = cursor
         page = _get(f"{NEARBLOCKS}/account/{account}/{kind}", params)
@@ -193,8 +195,8 @@ def fetch_account_history(account: str, kind: str = "txns", per_page: int = 25, 
         if not cursor:
             break
         time.sleep(1.2)  # stay well under the free-tier rate limit
-    if seen is None:
-        return rows
+    if seen is None:  # a first full download, fetched newest first
+        return sorted(rows, key=lambda r: int(r["block_timestamp"]))
     return known + sorted(rows, key=lambda r: int(r["block_timestamp"]))
 
 
