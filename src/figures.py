@@ -33,6 +33,16 @@ def pct(x: float, d: int = 0) -> str:
     return f"{x * 100:.{d}f}%"
 
 
+def _gap(ratio: float | None, d: int = 0) -> str:
+    """A ratio minus one as a percentage, or 'n/a' when a window had no wallet inflow (open_questions returns None)."""
+    return "n/a" if ratio is None else pct(ratio - 1, d)
+
+
+def _sgap(ratio: float | None, d: int = 0) -> str:
+    """The same, signed (sgn)."""
+    return "n/a" if ratio is None else sgn(ratio - 1, d)
+
+
 def spct(x: float) -> str:
     """A signed whole percentage, with a real minus sign."""
     return f"{x * 100:+.0f}%".replace("-", "−")
@@ -368,15 +378,15 @@ def figures() -> dict[str, str]:
               "oq_bb_fd": f"{bb['first_diff_confidential_bps']:.1f}", "oq_bb_pub": f"{bb['public_bps']:.1f}", "oq_bb_corr": f"{bb['corr_with_confidential']:.2f}",
               "oq_bb_corr_pub": f"{bb['corr_with_public']:.2f}", "oq_fe_conf": f"{fe['confidential_bps']:.1f}", "oq_fe_fd": f"{fe['first_diff_confidential_bps']:.1f}",
               "oq_weeks": str(oq["confidential_fee"]["weeks"]),
-              "oq_qi_share": pct(g["ytd"]["quote_improvement_share_of_reported"]), "oq_gap_ytd": pct(g["ytd"]["reported_over_wallets"] - 1),
-              "oq_gap_ytd_ex": pct(g["ytd"]["without_quote_improvement_over_wallets"] - 1, 1), "oq_gap_d30": pct(g["d30"]["reported_over_wallets"] - 1),
-              "oq_gap_d30_ex": pct(g["d30"]["without_quote_improvement_over_wallets"] - 1, 1), "oq_gap_all": pct(g["all_time"]["reported_over_wallets"] - 1),
-              "oq_gap_all_ex": pct(g["all_time"]["without_quote_improvement_over_wallets"] - 1, 1), "oq_gap_d7": pct(g["d7"]["reported_over_wallets"] - 1),
-              "oq_gap_d7_ex": pct(g["d7"]["without_quote_improvement_over_wallets"] - 1, 1), "oq_qi_ytd_usd": usd(g["ytd"]["quote_improvement_usd"])})
+              "oq_qi_share": pct(g["ytd"]["quote_improvement_share_of_reported"] or 0), "oq_gap_ytd": _gap(g["ytd"]["reported_over_wallets"]),
+              "oq_gap_ytd_ex": _gap(g["ytd"]["without_quote_improvement_over_wallets"], 1), "oq_gap_d30": _gap(g["d30"]["reported_over_wallets"]),
+              "oq_gap_d30_ex": _gap(g["d30"]["without_quote_improvement_over_wallets"], 1), "oq_gap_all": _gap(g["all_time"]["reported_over_wallets"]),
+              "oq_gap_all_ex": _gap(g["all_time"]["without_quote_improvement_over_wallets"], 1), "oq_gap_d7": _gap(g["d7"]["reported_over_wallets"]),
+              "oq_gap_d7_ex": _gap(g["d7"]["without_quote_improvement_over_wallets"], 1), "oq_qi_ytd_usd": usd(g["ytd"]["quote_improvement_usd"])})
     for w in ("d7", "d30", "ytd", "all_time"):
         k = "all" if w == "all_time" else w
-        f[f"oq_gap_{k}_s"] = sgn(g[w]["reported_over_wallets"] - 1)
-        f[f"oq_gap_{k}_ex_s"] = sgn(g[w]["without_quote_improvement_over_wallets"] - 1, 1)
+        f[f"oq_gap_{k}_s"] = _sgap(g[w]["reported_over_wallets"])
+        f[f"oq_gap_{k}_ex_s"] = _sgap(g[w]["without_quote_improvement_over_wallets"], 1)
     na, wl = oq["near_answer"], oq["withdrawal_lag"]
     f.update({"na_date": na["date"], "na_lo": f"{min(na['route_bps'].values()):g}", "na_hi": f"{max(na['route_bps'].values()):g}",
               "na_in_range": "Both measured rates sit inside that range" if na["all_within_quoted_routes"] else "At least one measured rate falls outside that range",

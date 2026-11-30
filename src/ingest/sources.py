@@ -160,6 +160,23 @@ def _row_key(row: dict) -> str:
     return str(row.get("receipt_id") or row.get("event_index") or row.get("id"))
 
 
+def _normalize(row: dict) -> dict:
+    """Give a NearBlocks receipt row the shape this project's readers expect.
+
+    Since NearBlocks' v3 switch (2026-11-22), v1 'txns' rows carry the deposit in actions_agg with actions[].deposit
+    null, and the receipt status, when given, in receipt_outcome (outcomes.status null). Read as-is, every transfer after
+    2026-11-13 counted as 0 NEAR. Older rows already have this shape and are left unchanged."""
+    acts = row.get("actions") or []
+    agg = (row.get("actions_agg") or {}).get("deposit")
+    if len(acts) == 1 and acts[0].get("deposit") is None and agg:
+        acts[0]["deposit"] = float(agg)
+    if (row.get("outcomes") or {}).get("status") is None:
+        # v1 now often returns status null; only an explicit false marks a failed receipt
+        ro = row.get("receipt_outcome") if isinstance(row.get("receipt_outcome"), dict) else {}
+        row["outcomes"] = {**(row.get("outcomes") or {}), "status": ro.get("status") is not False}
+    return row
+
+
 def _previous(source: str) -> list | None:
     files = sorted((RAW / source).glob("*.json"))
     return json.loads(files[-1].read_text()) if files else None
@@ -181,7 +198,7 @@ def fetch_account_history(account: str, kind: str = "txns", per_page: int = 25, 
         if cursor:
             params["cursor"] = cursor
         page = _get(f"{NEARBLOCKS}/account/{account}/{kind}", params)
-        batch = page.get("txns", [])
+        batch = [_normalize(r) for r in page.get("txns", [])]
         if not batch:
             break
         if seen is not None:
