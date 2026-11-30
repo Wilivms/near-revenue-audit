@@ -61,10 +61,16 @@ def withdrawal_lag() -> dict:
     c = pd.read_csv(OUT / "confidential_weekly.csv", index_col=0, parse_dates=True).dropna()
     y, x = c["rebuilt_buybacks_usd"], c["confidential_usd"]
     d = pd.DataFrame({"c0": x, "c1": x.shift(1), "p": c["public_usd"], "y": y}).dropna()
-    b = np.linalg.lstsq(d[["c0", "c1", "p"]].to_numpy(), d["y"].to_numpy(), rcond=None)[0] * 1e4
+    fit = lambda df: np.linalg.lstsq(df[["c0", "c1", "p"]].to_numpy(), df["y"].to_numpy(), rcond=None)[0] * 1e4
+    b, rng = fit(d), np.random.default_rng(7)
+    boot = np.array([fit(d.iloc[rng.integers(0, len(d), len(d))])[1] for _ in range(2000)])
+    p5, p95 = np.percentile(boot, [5, 95])
     return {"weeks": int(len(d)), "corr_by_lag": {str(k): float(y.corr(x.shift(k))) for k in (0, 1, 2)},
             "lag0_bps": float(b[0]), "lag1_bps": float(b[1]), "public_bps": float(b[2]), "total_confidential_bps": float(b[0] + b[1]),
-            "lag1_share": float(b[1] / (b[0] + b[1])) if b[0] + b[1] else None}
+            "lag1_share": float(b[1] / (b[0] + b[1])) if b[0] + b[1] else None,
+            # this week's and last week's volume move together, so the split between them is weakly identified
+            "corr_c0_c1": float(d["c0"].corr(d["c1"])), "lag1_boot_p5": float(p5), "lag1_boot_p95": float(p95),
+            "lag_established": bool(p5 > 0)}
 
 
 def near_answer(cf: dict) -> dict:

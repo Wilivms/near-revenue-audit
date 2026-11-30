@@ -3,184 +3,184 @@
 
 Each value printed in README, REPORT, THESIS, FAQ and the dashboard's static HTML comes from one key computed in [`src/figures.py`](src/figures.py) from the committed outputs in `data/processed/`. A test re-renders every document and fails if any printed value differs from the data. Tables rendered whole (findings, claims, payments) are listed once.
 
-569 keys.
+571 keys.
 
 | Key | Value | Printed in | Computed at |
 | --- | --- | --- | --- |
-| `anchor_daily_tx` | [ASxmSMNY…](https://testnet.nearblocks.io/txns/ASxmSMNYuZxciwdyFkFA… | README.md | [figures.py#L628](src/figures.py#L628) |
-| `anchor_main_pred_tx` | [8Wt4twDz…](https://nearblocks.io/txns/8Wt4twDzdZHn2YsBrnMfrbXTDqQa… | README.md | [figures.py#L630](src/figures.py#L630) |
-| `anchor_main_snap_tx` | [8Wt4twDz…](https://nearblocks.io/txns/8Wt4twDzdZHn2YsBrnMfrbXTDqQa… | README.md | [figures.py#L630](src/figures.py#L630) |
-| `anchor_pred_tx` | [AWcwWsaf…](https://testnet.nearblocks.io/txns/AWcwWsafGXGUw9zh1rZs… | README.md | [figures.py#L628](src/figures.py#L628) |
-| `anchor_snap_tx` | [92akEf38…](https://testnet.nearblocks.io/txns/92akEf38ouQ4D6JpHd9L… | README.md | [figures.py#L628](src/figures.py#L628) |
-| `asset_btc` | 37% | REPORT.md | [figures.py#L326](src/figures.py#L326) |
-| `asset_eth` | 14% | REPORT.md | [figures.py#L328](src/figures.py#L328) |
-| `asset_stable_bps` | 1.3 | REPORT.md | [figures.py#L330](src/figures.py#L330) |
-| `asset_stable_near` | 11% | REPORT.md | [figures.py#L329](src/figures.py#L329) |
-| `asset_stable_vol` | 31% | REPORT.md | [figures.py#L329](src/figures.py#L329) |
-| `asset_zec` | 14% | REPORT.md | [figures.py#L327](src/figures.py#L327) |
-| `be_vol_15` | $209M | REPORT.md | [figures.py#L306](src/figures.py#L306) |
-| `be_vol_8` | $392M | REPORT.md | [figures.py#L306](src/figures.py#L306) |
-| `be_vol_now` | $639M | README.md, REPORT.md, THESIS.md | [figures.py#L306](src/figures.py#L306) |
-| `bq_days` | 408 | README.md | [figures.py#L382](src/figures.py#L382) |
-| `bq_is_other_signers` | +5% | FAQ.md | [figures.py#L618](src/figures.py#L618) |
-| `bq_is_others` | +9% | FAQ.md, README.md | [figures.py#L618](src/figures.py#L618) |
-| `bq_is_rev` | -18% | FAQ.md, README.md, THESIS.md | [figures.py#L616](src/figures.py#L616) |
-| `bq_is_self_inc` | 99.9% | FAQ.md, README.md, THESIS.md | [figures.py#L617](src/figures.py#L617) |
-| `bq_is_self_nov` | 85% | FAQ.md | [figures.py#L617](src/figures.py#L617) |
-| `bq_is_tx` | +85% | FAQ.md, README.md, THESIS.md | [figures.py#L616](src/figures.py#L616) |
-| `bq_rev_near` | 3.292M | README.md | [figures.py#L380](src/figures.py#L380) |
-| `bq_rev_to` | 2026-11-12 | README.md | [figures.py#L381](src/figures.py#L381) |
-| `bq_supply_gap` | 0.06% | README.md | [figures.py#L381](src/figures.py#L381) |
-| `breakeven_cut` | 64x | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L299](src/figures.py#L299) |
-| `breakeven_now` | 41x | FAQ.md, README.md, REPORT.md, THESIS.md, dashboard (no-JS values) | [figures.py#L299](src/figures.py#L299) |
-| `btc_vol` | 44% | REPORT.md | [figures.py#L309](src/figures.py#L309) |
-| `buyback_rate` | 0.4% | REPORT.md | [figures.py#L297](src/figures.py#L297) |
-| `cap_b2b_all` | 5% | REPORT.md | [figures.py#L272](src/figures.py#L272) |
-| `cap_b2b_d30` | 10% | REPORT.md | [figures.py#L272](src/figures.py#L272) |
-| `cap_fe_all` | 12% | REPORT.md, THESIS.md | [figures.py#L271](src/figures.py#L271) |
-| `cap_fe_d30` | 19% | REPORT.md, THESIS.md | [figures.py#L271](src/figures.py#L271) |
-| `cap_qi_all` | 2% | REPORT.md | [figures.py#L273](src/figures.py#L273) |
-| `cap_qi_d30` | 4% | REPORT.md | [figures.py#L273](src/figures.py#L273) |
-| `cap_total_all` | 19% | REPORT.md | [figures.py#L270](src/figures.py#L270) |
-| `cap_total_d30` | 33% | REPORT.md | [figures.py#L270](src/figures.py#L270) |
-| `capture_last_week` | 25% | REPORT.md | [figures.py#L276](src/figures.py#L276) |
-| `capture_oct` | 35% | REPORT.md | [figures.py#L275](src/figures.py#L275) |
-| `captured_feb_oct` | 3.53M | README.md, REPORT.md, THESIS.md | [figures.py#L265](src/figures.py#L265) |
-| `claims_n` | 19 | README.md, REPORT.md, dashboard (no-JS values) | [figures.py#L893](src/figures.py#L893) |
-| `claims_passed` | 19/19 | README.md | [figures.py#L893](src/figures.py#L893) |
-| `claims_table` | (table) | README.md | [figures.py#L893](src/figures.py#L893) |
-| `conf_rev_range` | $2.8M–$4.1M | REPORT.md | [figures.py#L291](src/figures.py#L291) |
-| `conf_share_aug` | 13% | REPORT.md | [figures.py#L289](src/figures.py#L289) |
-| `conf_share_oct` | 41% | REPORT.md | [figures.py#L289](src/figures.py#L289) |
-| `conf_share_sep` | 28% | REPORT.md | [figures.py#L289](src/figures.py#L289) |
-| `conf_vol_since_launch` | $3.75B | REPORT.md | [figures.py#L290](src/figures.py#L290) |
-| `corr_conf_buyback` | 0.97 | REPORT.md | [figures.py#L284](src/figures.py#L284) |
-| `corr_pub_buyback` | 0.19 | REPORT.md | [figures.py#L284](src/figures.py#L284) |
-| `ct_block` | 224,505,096 | README.md, REPORT.md | [figures.py#L449](src/figures.py#L449) |
-| `ct_date` | 2026-11-14 | README.md, REPORT.md | [figures.py#L436](src/figures.py#L436) |
-| `ct_fe_bal` | 2.02M | README.md, REPORT.md, THESIS.md | [figures.py#L444](src/figures.py#L444) |
-| `ct_fe_liq` | $2.05M | README.md, REPORT.md | [figures.py#L443](src/figures.py#L443) |
-| `ct_fe_members` | 5 | README.md, REPORT.md | [figures.py#L439](src/figures.py#L439) |
-| `ct_fe_pay` | 2 | README.md, REPORT.md | [figures.py#L439](src/figures.py#L439) |
-| `ct_fe_policy` | 1 | README.md, REPORT.md | [figures.py#L439](src/figures.py#L439) |
-| `ct_fe_policy_change_day` | 2025-11-07 | README.md, REPORT.md | [figures.py#L441](src/figures.py#L441) |
-| `ct_fe_stable` | $2.45M | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L442](src/figures.py#L442) |
-| `ct_fe_stable_since` | $657k | README.md, REPORT.md | [figures.py#L442](src/figures.py#L442) |
-| `ct_fee_pips` | 1 | README.md | [figures.py#L447](src/figures.py#L447) |
-| `ct_held` | 4.30M | README.md, REPORT.md | [figures.py#L447](src/figures.py#L447) |
-| `ct_ms_bal` | 2.28M | README.md, REPORT.md | [figures.py#L437](src/figures.py#L437) |
-| `ct_ms_conf` | 2 | README.md, REPORT.md, THESIS.md | [figures.py#L436](src/figures.py#L436) |
-| `ct_ms_keys` | 4 | README.md, REPORT.md, THESIS.md | [figures.py#L436](src/figures.py#L436) |
-| `ct_ms_out` | 12,025 | README.md, REPORT.md | [figures.py#L437](src/figures.py#L437) |
-| `ct_ms_out_share` | 0.5% | README.md | [figures.py#L438](src/figures.py#L438) |
-| `ct_ms_requests` | 4 | README.md, REPORT.md | [figures.py#L437](src/figures.py#L437) |
-| `ct_oc_implicit` | 45,010 | FAQ.md, README.md, REPORT.md | [figures.py#L446](src/figures.py#L446) |
-| `ct_oc_members` | 4 | README.md, REPORT.md | [figures.py#L445](src/figures.py#L445) |
-| `ct_oc_one` | 4 | README.md, REPORT.md | [figures.py#L445](src/figures.py#L445) |
-| `ct_oc_pay` | 2 | README.md | [figures.py#L445](src/figures.py#L445) |
-| `ct_oc_to_bb` | 510k | README.md, REPORT.md | [figures.py#L446](src/figures.py#L446) |
-| `ct_one_signer` | 47% | FAQ.md, README.md, REPORT.md, THESIS.md, dashboard (no-JS values) | [figures.py#L448](src/figures.py#L448) |
-| `ct_payments_table` | (table) | REPORT.md | [figures.py#L449](src/figures.py#L449) |
-| `daily_fit_conf` | 9.2 | REPORT.md | [figures.py#L283](src/figures.py#L283) |
-| `data_to` | 2026-11-12 | FAQ.md, README.md, REPORT.md, THESIS.md, dashboard (no-JS values) | [figures.py#L254](src/figures.py#L254) |
-| `dp_b2_1` | 17 May 2026 | REPORT.md | [figures.py#L486](src/figures.py#L486) |
-| `dp_b2_2` | 27 Sep 2026 | REPORT.md | [figures.py#L486](src/figures.py#L486) |
-| `dp_b2_levels` | 1.9 → 2.5 → 5.0 | REPORT.md | [figures.py#L487](src/figures.py#L487) |
-| `dp_break` | 20 Sep 2026 | README.md, REPORT.md, THESIS.md, dashboard (no-JS values) | [figures.py#L484](src/figures.py#L484) |
-| `dp_break_after` | 4.8 | REPORT.md | [figures.py#L485](src/figures.py#L485) |
-| `dp_break_before` | 2.3 | REPORT.md | [figures.py#L485](src/figures.py#L485) |
-| `dp_break_hi` | 27 Sep 2026 | README.md, REPORT.md, THESIS.md | [figures.py#L484](src/figures.py#L484) |
-| `dp_break_lo` | 30 Aug 2026 | README.md, REPORT.md, THESIS.md | [figures.py#L484](src/figures.py#L484) |
-| `dp_cov_table` | (table) | REPORT.md | [figures.py#L490](src/figures.py#L490) |
-| `dp_gain20` | $1.53M | README.md | [figures.py#L500](src/figures.py#L500) |
-| `dp_int_bps` | 2.8 | README.md | [figures.py#L499](src/figures.py#L499) |
-| `dp_just_base` | 4.1% | README.md, REPORT.md | [figures.py#L496](src/figures.py#L496) |
-| `dp_just_bear` | 2.0% | README.md, REPORT.md, THESIS.md | [figures.py#L496](src/figures.py#L496) |
-| `dp_just_bull` | 16.2% | README.md, REPORT.md, THESIS.md | [figures.py#L496](src/figures.py#L496) |
-| `dp_lever_max` | 72% | README.md, THESIS.md | [figures.py#L499](src/figures.py#L499) |
-| `dp_lever_table` | (table) | README.md | [figures.py#L497](src/figures.py#L497) |
-| `dp_mde` | 0.48 | REPORT.md | [figures.py#L505](src/figures.py#L505) |
-| `dp_mde_n` | 32 | REPORT.md | [figures.py#L505](src/figures.py#L505) |
-| `dp_noref` | 39% | REPORT.md | [figures.py#L501](src/figures.py#L501) |
-| `dp_oc_share` | 22% | REPORT.md | [figures.py#L501](src/figures.py#L501) |
-| `dp_oct_cov` | 16.6% | REPORT.md | [figures.py#L495](src/figures.py#L495) |
-| `dp_oct_price` | +57% | REPORT.md | [figures.py#L493](src/figures.py#L493) |
-| `dp_oct_rev` | +26% | REPORT.md | [figures.py#L493](src/figures.py#L493) |
-| `dp_sep_cov` | 21.2% | REPORT.md | [figures.py#L495](src/figures.py#L495) |
-| `dp_sep_price` | +77% | REPORT.md | [figures.py#L494](src/figures.py#L494) |
-| `dp_sep_rev` | +146% | REPORT.md | [figures.py#L494](src/figures.py#L494) |
-| `dp_staker_real` | +3.3% | README.md, REPORT.md | [figures.py#L506](src/figures.py#L506) |
-| `dp_staker_real10` | +2.8% | REPORT.md | [figures.py#L506](src/figures.py#L506) |
-| `dp_take_table` | (table) | REPORT.md | [figures.py#L488](src/figures.py#L488) |
-| `dp_top1` | trustwallet | REPORT.md | [figures.py#L502](src/figures.py#L502) |
-| `dp_top1_cap` | 2.9% | REPORT.md | [figures.py#L502](src/figures.py#L502) |
-| `dp_top3_cap` | 6.2% | REPORT.md | [figures.py#L503](src/figures.py#L503) |
-| `dp_topvol` | swapkit | REPORT.md | [figures.py#L503](src/figures.py#L503) |
-| `dp_topvol_near` | 0.0% | REPORT.md | [figures.py#L504](src/figures.py#L504) |
-| `dp_topvol_vol` | 39% | REPORT.md | [figures.py#L504](src/figures.py#L504) |
-| `dp_unstaked_real` | −2.0% | README.md, REPORT.md | [figures.py#L507](src/figures.py#L507) |
-| `dp_weeks` | 37 | REPORT.md | [figures.py#L487](src/figures.py#L487) |
-| `drop1_over_uplift` | 74% | README.md, THESIS.md | [figures.py#L293](src/figures.py#L293) |
-| `drop1_usd` | $1.39M | FAQ.md, REPORT.md, THESIS.md | [figures.py#L290](src/figures.py#L290) |
-| `dune_fee_bps` | 7.4 | FAQ.md, REPORT.md | [figures.py#L285](src/figures.py#L285) |
-| `el_cut_vol` | +211% | REPORT.md | [figures.py#L419](src/figures.py#L419) |
-| `el_cuts` | 4 | REPORT.md | [figures.py#L418](src/figures.py#L418) |
-| `el_hi_g` | +11% | REPORT.md | [figures.py#L420](src/figures.py#L420) |
-| `el_hi_n` | 5 | REPORT.md | [figures.py#L420](src/figures.py#L420) |
-| `el_hi_v` | $579M | REPORT.md | [figures.py#L421](src/figures.py#L421) |
-| `el_lo_g` | −12% | REPORT.md | [figures.py#L421](src/figures.py#L421) |
-| `el_lo_n` | 16 | REPORT.md | [figures.py#L422](src/figures.py#L422) |
-| `el_n` | 32 | REPORT.md, THESIS.md | [figures.py#L417](src/figures.py#L417) |
-| `el_p` | 0.65 | REPORT.md | [figures.py#L417](src/figures.py#L417) |
-| `el_rho` | +0.08 | REPORT.md, THESIS.md | [figures.py#L417](src/figures.py#L417) |
-| `el_rise_vol` | +25% | REPORT.md | [figures.py#L418](src/figures.py#L418) |
-| `el_rises` | 6 | REPORT.md | [figures.py#L418](src/figures.py#L418) |
-| `emissions_gap` | 1.5% | REPORT.md | [figures.py#L266](src/figures.py#L266) |
-| `ev_exp_px3` | −6% | REPORT.md | [figures.py#L587](src/figures.py#L587) |
-| `ev_expected` | 4 | REPORT.md | [figures.py#L583](src/figures.py#L583) |
-| `ev_fs_px3` | +13% | REPORT.md | [figures.py#L587](src/figures.py#L587) |
-| `ev_halv_px3` | +0% | REPORT.md | [figures.py#L588](src/figures.py#L588) |
-| `ev_hsp_px3` | −16% | REPORT.md, THESIS.md | [figures.py#L586](src/figures.py#L586) |
-| `ev_n` | 7 | REPORT.md | [figures.py#L582](src/figures.py#L582) |
-| `ev_placebo` | 184 | REPORT.md | [figures.py#L583](src/figures.py#L583) |
-| `ev_snap_px14` | +56% | REPORT.md | [figures.py#L586](src/figures.py#L586) |
-| `ev_snap_px3` | +26% | FAQ.md, REPORT.md, THESIS.md | [figures.py#L585](src/figures.py#L585) |
-| `ev_snap_rev` | +150% | FAQ.md, REPORT.md | [figures.py#L585](src/figures.py#L585) |
-| `ev_table` | (table) | REPORT.md | [figures.py#L582](src/figures.py#L582) |
-| `ev_tests` | 41 | REPORT.md | [figures.py#L582](src/figures.py#L582) |
-| `ev_unusual` | 9 | REPORT.md | [figures.py#L582](src/figures.py#L582) |
-| `f100_bb` | $0.035 | README.md | [figures.py#L758](src/figures.py#L758) |
-| `f100_cover` | 21% | README.md, THESIS.md, dashboard (no-JS values) | [figures.py#L759](src/figures.py#L759) |
-| `f100_fe` | $0.014 | README.md | [figures.py#L759](src/figures.py#L759) |
-| `f100_fees` | $0.159 | README.md, THESIS.md | [figures.py#L758](src/figures.py#L758) |
-| `f100_fees_to` | 2026-11-10 | README.md | [figures.py#L758](src/figures.py#L758) |
-| `f100_from` | 2026-10-14 | README.md, THESIS.md | [figures.py#L758](src/figures.py#L758) |
-| `f100_issued` | $0.238 | README.md, THESIS.md, dashboard (no-JS values) | [figures.py#L759](src/figures.py#L759) |
-| `f100_near` | $0.049 | README.md, THESIS.md, dashboard (no-JS values) | [figures.py#L758](src/figures.py#L758) |
-| `f100_oc_int` | $0.431 | README.md | [figures.py#L762](src/figures.py#L762) |
-| `f100_oc_near` | $0.038 | README.md | [figures.py#L761](src/figures.py#L761) |
-| `f100_oc_pool` | $0.469 | README.md | [figures.py#L760](src/figures.py#L760) |
-| `f100_to` | 2026-11-12 | README.md, THESIS.md, dashboard (no-JS values) | [figures.py#L758](src/figures.py#L758) |
-| `f100_vol` | $3.77B | README.md | [figures.py#L760](src/figures.py#L760) |
-| `fd_ci` | 2.2–9.0 | FAQ.md, REPORT.md | [figures.py#L283](src/figures.py#L283) |
-| `fd_conf` | 5.5 | FAQ.md, README.md, REPORT.md | [figures.py#L282](src/figures.py#L282) |
-| `fd_pub` | 2.9 | REPORT.md | [figures.py#L282](src/figures.py#L282) |
-| `fefunds_near` | 2.0M | REPORT.md | [figures.py#L261](src/figures.py#L261) |
-| `fefunds_share` | 47% | REPORT.md | [figures.py#L261](src/figures.py#L261) |
-| `fit_ci` | 9.7–13.4 | FAQ.md, REPORT.md | [figures.py#L282](src/figures.py#L282) |
-| `fit_conf` | 11.0 | FAQ.md, README.md, REPORT.md | [figures.py#L281](src/figures.py#L281) |
-| `fit_pub` | 1.0 | FAQ.md, README.md, REPORT.md | [figures.py#L281](src/figures.py#L281) |
-| `fit_r2` | 0.85 | FAQ.md, REPORT.md | [figures.py#L281](src/figures.py#L281) |
-| `fit_weeks` | 13 | FAQ.md, REPORT.md | [figures.py#L281](src/figures.py#L281) |
-| `gross_last_week` | 16 | REPORT.md | [figures.py#L276](src/figures.py#L276) |
-| `hsp_earliest` | 2027-02-14 | REPORT.md, dashboard (no-JS values) | [figures.py#L308](src/figures.py#L308) |
-| `hsp_for` | 99.97% | README.md, REPORT.md, THESIS.md | [figures.py#L307](src/figures.py#L307) |
-| `hsp_status` | Timelock | REPORT.md | [figures.py#L308](src/figures.py#L308) |
-| `hsp_timelock_end` | 2026-11-16 | README.md, REPORT.md | [figures.py#L308](src/figures.py#L308) |
-| `hsp_turnout` | 62% | REPORT.md | [figures.py#L307](src/figures.py#L307) |
-| `hsp_voters` | 36 | REPORT.md | [figures.py#L307](src/figures.py#L307) |
-| `ic_back` | 3 | FAQ.md, REPORT.md, THESIS.md | [figures.py#L564](src/figures.py#L564) |
-| `ic_cut` | 10 | FAQ.md, REPORT.md, THESIS.md | [figures.py#L564](src/figures.py#L564) |
+| `anchor_daily_tx` | [ASxmSMNY…](https://testnet.nearblocks.io/txns/ASxmSMNYuZxciwdyFkFA… | README.md | [figures.py#L639](src/figures.py#L639) |
+| `anchor_main_pred_tx` | [8Wt4twDz…](https://nearblocks.io/txns/8Wt4twDzdZHn2YsBrnMfrbXTDqQa… | README.md | [figures.py#L641](src/figures.py#L641) |
+| `anchor_main_snap_tx` | [8Wt4twDz…](https://nearblocks.io/txns/8Wt4twDzdZHn2YsBrnMfrbXTDqQa… | README.md | [figures.py#L641](src/figures.py#L641) |
+| `anchor_pred_tx` | [AWcwWsaf…](https://testnet.nearblocks.io/txns/AWcwWsafGXGUw9zh1rZs… | README.md | [figures.py#L639](src/figures.py#L639) |
+| `anchor_snap_tx` | [92akEf38…](https://testnet.nearblocks.io/txns/92akEf38ouQ4D6JpHd9L… | README.md | [figures.py#L639](src/figures.py#L639) |
+| `asset_btc` | 37% | REPORT.md | [figures.py#L331](src/figures.py#L331) |
+| `asset_eth` | 14% | REPORT.md | [figures.py#L333](src/figures.py#L333) |
+| `asset_stable_bps` | 1.3 | REPORT.md | [figures.py#L335](src/figures.py#L335) |
+| `asset_stable_near` | 11% | REPORT.md | [figures.py#L334](src/figures.py#L334) |
+| `asset_stable_vol` | 31% | REPORT.md | [figures.py#L334](src/figures.py#L334) |
+| `asset_zec` | 14% | REPORT.md | [figures.py#L332](src/figures.py#L332) |
+| `be_vol_15` | $209M | REPORT.md | [figures.py#L311](src/figures.py#L311) |
+| `be_vol_8` | $392M | REPORT.md | [figures.py#L311](src/figures.py#L311) |
+| `be_vol_now` | $639M | README.md, REPORT.md, THESIS.md | [figures.py#L311](src/figures.py#L311) |
+| `bq_days` | 408 | README.md | [figures.py#L393](src/figures.py#L393) |
+| `bq_is_other_signers` | +5% | FAQ.md | [figures.py#L629](src/figures.py#L629) |
+| `bq_is_others` | +9% | FAQ.md, README.md | [figures.py#L629](src/figures.py#L629) |
+| `bq_is_rev` | -18% | FAQ.md, README.md, THESIS.md | [figures.py#L627](src/figures.py#L627) |
+| `bq_is_self_inc` | 99.9% | FAQ.md, README.md, THESIS.md | [figures.py#L628](src/figures.py#L628) |
+| `bq_is_self_nov` | 85% | FAQ.md | [figures.py#L628](src/figures.py#L628) |
+| `bq_is_tx` | +85% | FAQ.md, README.md, THESIS.md | [figures.py#L627](src/figures.py#L627) |
+| `bq_rev_near` | 3.292M | README.md | [figures.py#L391](src/figures.py#L391) |
+| `bq_rev_to` | 2026-11-12 | README.md | [figures.py#L392](src/figures.py#L392) |
+| `bq_supply_gap` | 0.06% | README.md | [figures.py#L392](src/figures.py#L392) |
+| `breakeven_cut` | 64x | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L304](src/figures.py#L304) |
+| `breakeven_now` | 41x | FAQ.md, README.md, REPORT.md, THESIS.md, dashboard (no-JS values) | [figures.py#L304](src/figures.py#L304) |
+| `btc_vol` | 44% | REPORT.md | [figures.py#L314](src/figures.py#L314) |
+| `buyback_rate` | 0.4% | REPORT.md | [figures.py#L302](src/figures.py#L302) |
+| `cap_b2b_all` | 5% | REPORT.md | [figures.py#L277](src/figures.py#L277) |
+| `cap_b2b_d30` | 10% | REPORT.md | [figures.py#L277](src/figures.py#L277) |
+| `cap_fe_all` | 12% | REPORT.md, THESIS.md | [figures.py#L276](src/figures.py#L276) |
+| `cap_fe_d30` | 19% | REPORT.md, THESIS.md | [figures.py#L276](src/figures.py#L276) |
+| `cap_qi_all` | 2% | REPORT.md | [figures.py#L278](src/figures.py#L278) |
+| `cap_qi_d30` | 4% | REPORT.md | [figures.py#L278](src/figures.py#L278) |
+| `cap_total_all` | 19% | REPORT.md | [figures.py#L275](src/figures.py#L275) |
+| `cap_total_d30` | 33% | REPORT.md | [figures.py#L275](src/figures.py#L275) |
+| `capture_last_week` | 25% | REPORT.md | [figures.py#L281](src/figures.py#L281) |
+| `capture_oct` | 35% | REPORT.md | [figures.py#L280](src/figures.py#L280) |
+| `captured_feb_oct` | 3.53M | README.md, REPORT.md, THESIS.md | [figures.py#L270](src/figures.py#L270) |
+| `claims_n` | 19 | README.md, REPORT.md, dashboard (no-JS values) | [figures.py#L904](src/figures.py#L904) |
+| `claims_passed` | 19/19 | README.md | [figures.py#L904](src/figures.py#L904) |
+| `claims_table` | (table) | README.md | [figures.py#L904](src/figures.py#L904) |
+| `conf_rev_range` | $2.8M–$4.1M | REPORT.md | [figures.py#L296](src/figures.py#L296) |
+| `conf_share_aug` | 13% | REPORT.md | [figures.py#L294](src/figures.py#L294) |
+| `conf_share_oct` | 41% | REPORT.md | [figures.py#L294](src/figures.py#L294) |
+| `conf_share_sep` | 28% | REPORT.md | [figures.py#L294](src/figures.py#L294) |
+| `conf_vol_since_launch` | $3.75B | REPORT.md | [figures.py#L295](src/figures.py#L295) |
+| `corr_conf_buyback` | 0.97 | REPORT.md | [figures.py#L289](src/figures.py#L289) |
+| `corr_pub_buyback` | 0.19 | REPORT.md | [figures.py#L289](src/figures.py#L289) |
+| `ct_block` | 224,505,096 | README.md, REPORT.md | [figures.py#L460](src/figures.py#L460) |
+| `ct_date` | 2026-11-14 | README.md, REPORT.md | [figures.py#L447](src/figures.py#L447) |
+| `ct_fe_bal` | 2.02M | README.md, REPORT.md, THESIS.md | [figures.py#L455](src/figures.py#L455) |
+| `ct_fe_liq` | $2.05M | README.md, REPORT.md | [figures.py#L454](src/figures.py#L454) |
+| `ct_fe_members` | 5 | README.md, REPORT.md | [figures.py#L450](src/figures.py#L450) |
+| `ct_fe_pay` | 2 | README.md, REPORT.md | [figures.py#L450](src/figures.py#L450) |
+| `ct_fe_policy` | 1 | README.md, REPORT.md | [figures.py#L450](src/figures.py#L450) |
+| `ct_fe_policy_change_day` | 2025-11-07 | README.md, REPORT.md | [figures.py#L452](src/figures.py#L452) |
+| `ct_fe_stable` | $2.45M | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L453](src/figures.py#L453) |
+| `ct_fe_stable_since` | $657k | README.md, REPORT.md | [figures.py#L453](src/figures.py#L453) |
+| `ct_fee_pips` | 1 | README.md | [figures.py#L458](src/figures.py#L458) |
+| `ct_held` | 4.30M | README.md, REPORT.md | [figures.py#L458](src/figures.py#L458) |
+| `ct_ms_bal` | 2.28M | README.md, REPORT.md | [figures.py#L448](src/figures.py#L448) |
+| `ct_ms_conf` | 2 | README.md, REPORT.md, THESIS.md | [figures.py#L447](src/figures.py#L447) |
+| `ct_ms_keys` | 4 | README.md, REPORT.md, THESIS.md | [figures.py#L447](src/figures.py#L447) |
+| `ct_ms_out` | 12,025 | README.md, REPORT.md | [figures.py#L448](src/figures.py#L448) |
+| `ct_ms_out_share` | 0.5% | README.md | [figures.py#L449](src/figures.py#L449) |
+| `ct_ms_requests` | 4 | README.md, REPORT.md | [figures.py#L448](src/figures.py#L448) |
+| `ct_oc_implicit` | 45,010 | FAQ.md, README.md, REPORT.md | [figures.py#L457](src/figures.py#L457) |
+| `ct_oc_members` | 4 | README.md, REPORT.md | [figures.py#L456](src/figures.py#L456) |
+| `ct_oc_one` | 4 | README.md, REPORT.md | [figures.py#L456](src/figures.py#L456) |
+| `ct_oc_pay` | 2 | README.md | [figures.py#L456](src/figures.py#L456) |
+| `ct_oc_to_bb` | 510k | README.md, REPORT.md | [figures.py#L457](src/figures.py#L457) |
+| `ct_one_signer` | 47% | FAQ.md, README.md, REPORT.md, THESIS.md, dashboard (no-JS values) | [figures.py#L459](src/figures.py#L459) |
+| `ct_payments_table` | (table) | REPORT.md | [figures.py#L460](src/figures.py#L460) |
+| `daily_fit_conf` | 9.2 | REPORT.md | [figures.py#L288](src/figures.py#L288) |
+| `data_to` | 2026-11-12 | FAQ.md, README.md, REPORT.md, THESIS.md, dashboard (no-JS values) | [figures.py#L259](src/figures.py#L259) |
+| `dp_b2_1` | 17 May 2026 | REPORT.md | [figures.py#L497](src/figures.py#L497) |
+| `dp_b2_2` | 27 Sep 2026 | REPORT.md | [figures.py#L497](src/figures.py#L497) |
+| `dp_b2_levels` | 1.9 → 2.5 → 5.0 | REPORT.md | [figures.py#L498](src/figures.py#L498) |
+| `dp_break` | 20 Sep 2026 | README.md, REPORT.md, THESIS.md, dashboard (no-JS values) | [figures.py#L495](src/figures.py#L495) |
+| `dp_break_after` | 4.8 | REPORT.md | [figures.py#L496](src/figures.py#L496) |
+| `dp_break_before` | 2.3 | REPORT.md | [figures.py#L496](src/figures.py#L496) |
+| `dp_break_hi` | 27 Sep 2026 | README.md, REPORT.md, THESIS.md | [figures.py#L495](src/figures.py#L495) |
+| `dp_break_lo` | 30 Aug 2026 | README.md, REPORT.md, THESIS.md | [figures.py#L495](src/figures.py#L495) |
+| `dp_cov_table` | (table) | REPORT.md | [figures.py#L501](src/figures.py#L501) |
+| `dp_gain20` | $1.53M | README.md | [figures.py#L511](src/figures.py#L511) |
+| `dp_int_bps` | 2.8 | README.md | [figures.py#L510](src/figures.py#L510) |
+| `dp_just_base` | 4.1% | README.md, REPORT.md | [figures.py#L507](src/figures.py#L507) |
+| `dp_just_bear` | 2.0% | README.md, REPORT.md, THESIS.md | [figures.py#L507](src/figures.py#L507) |
+| `dp_just_bull` | 16.2% | README.md, REPORT.md, THESIS.md | [figures.py#L507](src/figures.py#L507) |
+| `dp_lever_max` | 72% | README.md, THESIS.md | [figures.py#L510](src/figures.py#L510) |
+| `dp_lever_table` | (table) | README.md | [figures.py#L508](src/figures.py#L508) |
+| `dp_mde` | 0.48 | REPORT.md | [figures.py#L516](src/figures.py#L516) |
+| `dp_mde_n` | 32 | REPORT.md | [figures.py#L516](src/figures.py#L516) |
+| `dp_noref` | 39% | REPORT.md | [figures.py#L512](src/figures.py#L512) |
+| `dp_oc_share` | 22% | REPORT.md | [figures.py#L512](src/figures.py#L512) |
+| `dp_oct_cov` | 16.6% | REPORT.md | [figures.py#L506](src/figures.py#L506) |
+| `dp_oct_price` | +57% | REPORT.md | [figures.py#L504](src/figures.py#L504) |
+| `dp_oct_rev` | +26% | REPORT.md | [figures.py#L504](src/figures.py#L504) |
+| `dp_sep_cov` | 21.2% | REPORT.md | [figures.py#L506](src/figures.py#L506) |
+| `dp_sep_price` | +77% | REPORT.md | [figures.py#L505](src/figures.py#L505) |
+| `dp_sep_rev` | +146% | REPORT.md | [figures.py#L505](src/figures.py#L505) |
+| `dp_staker_real` | +3.3% | README.md, REPORT.md | [figures.py#L517](src/figures.py#L517) |
+| `dp_staker_real10` | +2.8% | REPORT.md | [figures.py#L517](src/figures.py#L517) |
+| `dp_take_table` | (table) | REPORT.md | [figures.py#L499](src/figures.py#L499) |
+| `dp_top1` | trustwallet | REPORT.md | [figures.py#L513](src/figures.py#L513) |
+| `dp_top1_cap` | 2.9% | REPORT.md | [figures.py#L513](src/figures.py#L513) |
+| `dp_top3_cap` | 6.2% | REPORT.md | [figures.py#L514](src/figures.py#L514) |
+| `dp_topvol` | swapkit | REPORT.md | [figures.py#L514](src/figures.py#L514) |
+| `dp_topvol_near` | 0.0% | REPORT.md | [figures.py#L515](src/figures.py#L515) |
+| `dp_topvol_vol` | 39% | REPORT.md | [figures.py#L515](src/figures.py#L515) |
+| `dp_unstaked_real` | −2.0% | README.md, REPORT.md | [figures.py#L518](src/figures.py#L518) |
+| `dp_weeks` | 37 | REPORT.md | [figures.py#L498](src/figures.py#L498) |
+| `drop1_over_uplift` | 74% | README.md, THESIS.md | [figures.py#L298](src/figures.py#L298) |
+| `drop1_usd` | $1.39M | FAQ.md, REPORT.md, THESIS.md | [figures.py#L295](src/figures.py#L295) |
+| `dune_fee_bps` | 7.4 | FAQ.md, REPORT.md | [figures.py#L290](src/figures.py#L290) |
+| `el_cut_vol` | +211% | REPORT.md | [figures.py#L430](src/figures.py#L430) |
+| `el_cuts` | 4 | REPORT.md | [figures.py#L429](src/figures.py#L429) |
+| `el_hi_g` | +11% | REPORT.md | [figures.py#L431](src/figures.py#L431) |
+| `el_hi_n` | 5 | REPORT.md | [figures.py#L431](src/figures.py#L431) |
+| `el_hi_v` | $579M | REPORT.md | [figures.py#L432](src/figures.py#L432) |
+| `el_lo_g` | −12% | REPORT.md | [figures.py#L432](src/figures.py#L432) |
+| `el_lo_n` | 16 | REPORT.md | [figures.py#L433](src/figures.py#L433) |
+| `el_n` | 32 | REPORT.md, THESIS.md | [figures.py#L428](src/figures.py#L428) |
+| `el_p` | 0.65 | REPORT.md | [figures.py#L428](src/figures.py#L428) |
+| `el_rho` | +0.08 | REPORT.md, THESIS.md | [figures.py#L428](src/figures.py#L428) |
+| `el_rise_vol` | +25% | REPORT.md | [figures.py#L429](src/figures.py#L429) |
+| `el_rises` | 6 | REPORT.md | [figures.py#L429](src/figures.py#L429) |
+| `emissions_gap` | 1.5% | REPORT.md | [figures.py#L271](src/figures.py#L271) |
+| `ev_exp_px3` | −6% | REPORT.md | [figures.py#L598](src/figures.py#L598) |
+| `ev_expected` | 4 | REPORT.md | [figures.py#L594](src/figures.py#L594) |
+| `ev_fs_px3` | +13% | REPORT.md | [figures.py#L598](src/figures.py#L598) |
+| `ev_halv_px3` | +0% | REPORT.md | [figures.py#L599](src/figures.py#L599) |
+| `ev_hsp_px3` | −16% | REPORT.md, THESIS.md | [figures.py#L597](src/figures.py#L597) |
+| `ev_n` | 7 | REPORT.md | [figures.py#L593](src/figures.py#L593) |
+| `ev_placebo` | 184 | REPORT.md | [figures.py#L594](src/figures.py#L594) |
+| `ev_snap_px14` | +56% | REPORT.md | [figures.py#L597](src/figures.py#L597) |
+| `ev_snap_px3` | +26% | FAQ.md, REPORT.md, THESIS.md | [figures.py#L596](src/figures.py#L596) |
+| `ev_snap_rev` | +150% | FAQ.md, REPORT.md | [figures.py#L596](src/figures.py#L596) |
+| `ev_table` | (table) | REPORT.md | [figures.py#L593](src/figures.py#L593) |
+| `ev_tests` | 41 | REPORT.md | [figures.py#L593](src/figures.py#L593) |
+| `ev_unusual` | 9 | REPORT.md | [figures.py#L593](src/figures.py#L593) |
+| `f100_bb` | $0.035 | README.md | [figures.py#L769](src/figures.py#L769) |
+| `f100_cover` | 21% | README.md, THESIS.md, dashboard (no-JS values) | [figures.py#L770](src/figures.py#L770) |
+| `f100_fe` | $0.014 | README.md | [figures.py#L770](src/figures.py#L770) |
+| `f100_fees` | $0.159 | README.md, THESIS.md | [figures.py#L769](src/figures.py#L769) |
+| `f100_fees_to` | 2026-11-10 | README.md | [figures.py#L769](src/figures.py#L769) |
+| `f100_from` | 2026-10-14 | README.md, THESIS.md | [figures.py#L769](src/figures.py#L769) |
+| `f100_issued` | $0.238 | README.md, THESIS.md, dashboard (no-JS values) | [figures.py#L770](src/figures.py#L770) |
+| `f100_near` | $0.049 | README.md, THESIS.md, dashboard (no-JS values) | [figures.py#L769](src/figures.py#L769) |
+| `f100_oc_int` | $0.431 | README.md | [figures.py#L773](src/figures.py#L773) |
+| `f100_oc_near` | $0.038 | README.md | [figures.py#L772](src/figures.py#L772) |
+| `f100_oc_pool` | $0.469 | README.md | [figures.py#L771](src/figures.py#L771) |
+| `f100_to` | 2026-11-12 | README.md, THESIS.md, dashboard (no-JS values) | [figures.py#L769](src/figures.py#L769) |
+| `f100_vol` | $3.77B | README.md | [figures.py#L771](src/figures.py#L771) |
+| `fd_ci` | 2.2–9.0 | FAQ.md, REPORT.md | [figures.py#L288](src/figures.py#L288) |
+| `fd_conf` | 5.5 | FAQ.md, README.md, REPORT.md | [figures.py#L287](src/figures.py#L287) |
+| `fd_pub` | 2.9 | REPORT.md | [figures.py#L287](src/figures.py#L287) |
+| `fefunds_near` | 2.0M | REPORT.md | [figures.py#L266](src/figures.py#L266) |
+| `fefunds_share` | 47% | REPORT.md | [figures.py#L266](src/figures.py#L266) |
+| `fit_ci` | 9.7–13.4 | FAQ.md, REPORT.md | [figures.py#L287](src/figures.py#L287) |
+| `fit_conf` | 11.0 | FAQ.md, README.md, REPORT.md | [figures.py#L286](src/figures.py#L286) |
+| `fit_pub` | 1.0 | FAQ.md, README.md, REPORT.md | [figures.py#L286](src/figures.py#L286) |
+| `fit_r2` | 0.85 | FAQ.md, REPORT.md | [figures.py#L286](src/figures.py#L286) |
+| `fit_weeks` | 13 | FAQ.md, REPORT.md | [figures.py#L286](src/figures.py#L286) |
+| `gross_last_week` | 16 | REPORT.md | [figures.py#L281](src/figures.py#L281) |
+| `hsp_earliest` | 2027-02-14 | REPORT.md, dashboard (no-JS values) | [figures.py#L313](src/figures.py#L313) |
+| `hsp_for` | 99.97% | README.md, REPORT.md, THESIS.md | [figures.py#L312](src/figures.py#L312) |
+| `hsp_status` | Timelock | REPORT.md | [figures.py#L313](src/figures.py#L313) |
+| `hsp_timelock_end` | 2026-11-16 | README.md, REPORT.md | [figures.py#L313](src/figures.py#L313) |
+| `hsp_turnout` | 62% | REPORT.md | [figures.py#L312](src/figures.py#L312) |
+| `hsp_voters` | 36 | REPORT.md | [figures.py#L312](src/figures.py#L312) |
+| `ic_back` | 3 | FAQ.md, REPORT.md, THESIS.md | [figures.py#L575](src/figures.py#L575) |
+| `ic_cut` | 10 | FAQ.md, REPORT.md, THESIS.md | [figures.py#L575](src/figures.py#L575) |
 | `ic_d_near_usd_change` | −13% | FAQ.md, REPORT.md | src/figures.py |
 | `ic_d_new_senders_change` | −12% | REPORT.md | src/figures.py |
 | `ic_d_senders_change` | −6% | FAQ.md, REPORT.md | src/figures.py |
@@ -199,49 +199,49 @@ Each value printed in README, REPORT, THESIS, FAQ and the dashboard's static HTM
 | `ic_dp_top_kept_half` | 0.09 | REPORT.md | src/figures.py |
 | `ic_dp_top_volume_change` | 0.09 | REPORT.md | src/figures.py |
 | `ic_dp_volume_usd_change` | 0.09 | REPORT.md | src/figures.py |
-| `ic_first_day` | 75% | REPORT.md | [figures.py#L563](src/figures.py#L563) |
-| `ic_first_hour` | 59% | REPORT.md | [figures.py#L563](src/figures.py#L563) |
-| `ic_from` | 08:33 | FAQ.md, REPORT.md | [figures.py#L553](src/figures.py#L553) |
-| `ic_gap_week` | 9 | REPORT.md | [figures.py#L555](src/figures.py#L555) |
-| `ic_hours` | 3.7 | FAQ.md, REPORT.md, THESIS.md | [figures.py#L553](src/figures.py#L553) |
-| `ic_pn` | 21 | FAQ.md, REPORT.md, THESIS.md | [figures.py#L563](src/figures.py#L563) |
-| `ic_rev_lost` | $2,014 | FAQ.md, REPORT.md, THESIS.md | [figures.py#L554](src/figures.py#L554) |
-| `ic_to` | 12:16 | FAQ.md, REPORT.md | [figures.py#L553](src/figures.py#L553) |
-| `ic_top` | 25 | REPORT.md | [figures.py#L560](src/figures.py#L560) |
-| `ic_top_nov` | −35% | REPORT.md | [figures.py#L564](src/figures.py#L564) |
-| `ic_top_vol` | −39% | FAQ.md, THESIS.md | [figures.py#L561](src/figures.py#L561) |
-| `ic_vol_lost` | $7.10M | REPORT.md | [figures.py#L554](src/figures.py#L554) |
-| `im_g5` | 83% | FAQ.md, README.md, THESIS.md | [figures.py#L518](src/figures.py#L518) |
-| `im_g5_hi` | 91% | REPORT.md | [figures.py#L518](src/figures.py#L518) |
-| `im_g5_lo` | 75% | REPORT.md | [figures.py#L518](src/figures.py#L518) |
-| `im_hi` | 41 | README.md | [figures.py#L516](src/figures.py#L516) |
-| `im_lo` | 10 | README.md | [figures.py#L516](src/figures.py#L516) |
-| `im_mid` | 24 | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L517](src/figures.py#L517) |
-| `im_mid_vol` | $3.0B | FAQ.md, REPORT.md | [figures.py#L517](src/figures.py#L517) |
-| `im_peer` | 20x | FAQ.md, REPORT.md | [figures.py#L519](src/figures.py#L519) |
+| `ic_first_day` | 75% | REPORT.md | [figures.py#L574](src/figures.py#L574) |
+| `ic_first_hour` | 59% | REPORT.md | [figures.py#L574](src/figures.py#L574) |
+| `ic_from` | 08:33 | FAQ.md, REPORT.md | [figures.py#L564](src/figures.py#L564) |
+| `ic_gap_week` | 9 | REPORT.md | [figures.py#L566](src/figures.py#L566) |
+| `ic_hours` | 3.7 | FAQ.md, REPORT.md, THESIS.md | [figures.py#L564](src/figures.py#L564) |
+| `ic_pn` | 21 | FAQ.md, REPORT.md, THESIS.md | [figures.py#L574](src/figures.py#L574) |
+| `ic_rev_lost` | $2,014 | FAQ.md, REPORT.md, THESIS.md | [figures.py#L565](src/figures.py#L565) |
+| `ic_to` | 12:16 | FAQ.md, REPORT.md | [figures.py#L564](src/figures.py#L564) |
+| `ic_top` | 25 | REPORT.md | [figures.py#L571](src/figures.py#L571) |
+| `ic_top_nov` | −35% | REPORT.md | [figures.py#L575](src/figures.py#L575) |
+| `ic_top_vol` | −39% | FAQ.md, THESIS.md | [figures.py#L572](src/figures.py#L572) |
+| `ic_vol_lost` | $7.10M | REPORT.md | [figures.py#L565](src/figures.py#L565) |
+| `im_g5` | 83% | FAQ.md, README.md, THESIS.md | [figures.py#L529](src/figures.py#L529) |
+| `im_g5_hi` | 91% | REPORT.md | [figures.py#L529](src/figures.py#L529) |
+| `im_g5_lo` | 75% | REPORT.md | [figures.py#L529](src/figures.py#L529) |
+| `im_hi` | 41 | README.md | [figures.py#L527](src/figures.py#L527) |
+| `im_lo` | 10 | README.md | [figures.py#L527](src/figures.py#L527) |
+| `im_mid` | 24 | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L528](src/figures.py#L528) |
+| `im_mid_vol` | $3.0B | FAQ.md, REPORT.md | [figures.py#L528](src/figures.py#L528) |
+| `im_peer` | 20x | FAQ.md, REPORT.md | [figures.py#L530](src/figures.py#L530) |
 | `im_table` | (table) | REPORT.md | src/figures.py |
-| `im_take` | 4.9 | REPORT.md | [figures.py#L519](src/figures.py#L519) |
-| `im_volg` | +48% | REPORT.md | [figures.py#L519](src/figures.py#L519) |
-| `issuance` | 2.43% | README.md, REPORT.md | [figures.py#L297](src/figures.py#L297) |
-| `issued_feb_oct` | 23.9M | README.md, REPORT.md, THESIS.md | [figures.py#L265](src/figures.py#L265) |
-| `jump_dune` | 54% | REPORT.md | [figures.py#L288](src/figures.py#L288) |
-| `jump_fd` | 22% | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L288](src/figures.py#L288) |
-| `jump_levels` | 84% | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L288](src/figures.py#L288) |
-| `jump_rise` | 3.3 | REPORT.md | [figures.py#L287](src/figures.py#L287) |
-| `jump_share_change` | 28 | REPORT.md | [figures.py#L287](src/figures.py#L287) |
-| `kill1` | 159% | REPORT.md, THESIS.md | [figures.py#L310](src/figures.py#L310) |
-| `ll_best` | r = +0.15, p = 0.15 before correction (L1 transactions, 1-week lag) | REPORT.md | [figures.py#L312](src/figures.py#L312) |
-| `ll_beta` | 1.45 | REPORT.md | [figures.py#L313](src/figures.py#L313) |
-| `ll_rev_active` | -0.03 | REPORT.md | [figures.py#L314](src/figures.py#L314) |
-| `ll_rev_price` | 0.11 | REPORT.md | [figures.py#L314](src/figures.py#L314) |
-| `ll_rev_txns` | 0.52 | REPORT.md | [figures.py#L313](src/figures.py#L313) |
-| `ll_rev_vol` | 0.45 | REPORT.md | [figures.py#L313](src/figures.py#L313) |
-| `ll_rev_weeks` | 36 | REPORT.md | [figures.py#L314](src/figures.py#L314) |
-| `ll_sig` | 0 | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L311](src/figures.py#L311) |
-| `ll_tests` | 24 | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L311](src/figures.py#L311) |
-| `ll_weeks` | 98 | REPORT.md | [figures.py#L311](src/figures.py#L311) |
-| `log_n` | 70 | README.md | src/figures.py |
-| `loo` | 10.7–12.2 | REPORT.md | [figures.py#L283](src/figures.py#L283) |
+| `im_take` | 4.9 | REPORT.md | [figures.py#L530](src/figures.py#L530) |
+| `im_volg` | +48% | REPORT.md | [figures.py#L530](src/figures.py#L530) |
+| `issuance` | 2.43% | README.md, REPORT.md | [figures.py#L302](src/figures.py#L302) |
+| `issued_feb_oct` | 23.9M | README.md, REPORT.md, THESIS.md | [figures.py#L270](src/figures.py#L270) |
+| `jump_dune` | 54% | REPORT.md | [figures.py#L293](src/figures.py#L293) |
+| `jump_fd` | 22% | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L293](src/figures.py#L293) |
+| `jump_levels` | 84% | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L293](src/figures.py#L293) |
+| `jump_rise` | 3.3 | REPORT.md | [figures.py#L292](src/figures.py#L292) |
+| `jump_share_change` | 28 | REPORT.md | [figures.py#L292](src/figures.py#L292) |
+| `kill1` | 159% | REPORT.md, THESIS.md | [figures.py#L315](src/figures.py#L315) |
+| `ll_best` | r = +0.15, p = 0.15 before correction (L1 transactions, 1-week lag) | REPORT.md | [figures.py#L317](src/figures.py#L317) |
+| `ll_beta` | 1.45 | REPORT.md | [figures.py#L318](src/figures.py#L318) |
+| `ll_rev_active` | -0.03 | REPORT.md | [figures.py#L319](src/figures.py#L319) |
+| `ll_rev_price` | 0.11 | REPORT.md | [figures.py#L319](src/figures.py#L319) |
+| `ll_rev_txns` | 0.52 | REPORT.md | [figures.py#L318](src/figures.py#L318) |
+| `ll_rev_vol` | 0.45 | REPORT.md | [figures.py#L318](src/figures.py#L318) |
+| `ll_rev_weeks` | 36 | REPORT.md | [figures.py#L319](src/figures.py#L319) |
+| `ll_sig` | 0 | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L316](src/figures.py#L316) |
+| `ll_tests` | 24 | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L316](src/figures.py#L316) |
+| `ll_weeks` | 98 | REPORT.md | [figures.py#L316](src/figures.py#L316) |
+| `log_n` | 71 | README.md | src/figures.py |
+| `loo` | 10.7–12.2 | REPORT.md | [figures.py#L288](src/figures.py#L288) |
 | `mc_base` | 18% | FAQ.md, README.md, REPORT.md, THESIS.md, dashboard (no-JS values) | src/figures.py |
 | `mc_base_band` | 5–75% | REPORT.md, THESIS.md | src/figures.py |
 | `mc_base_p` | 7% | README.md, REPORT.md, THESIS.md | src/figures.py |
@@ -270,260 +270,262 @@ Each value printed in README, REPORT, THESIS, FAQ and the dashboard's static HTM
 | `mc_windcut` | 12% | REPORT.md | src/figures.py |
 | `mc_windcut_band` | 4–46% | REPORT.md | src/figures.py |
 | `mc_windcut_p` | 3% | REPORT.md | src/figures.py |
-| `mcap_date` | 2026-11-13 | README.md, THESIS.md | [figures.py#L303](src/figures.py#L303) |
-| `na_date` | 2026-11-30 | FAQ.md, README.md, REPORT.md | [figures.py#L372](src/figures.py#L372) |
-| `na_hi` | 20 | README.md, REPORT.md | [figures.py#L372](src/figures.py#L372) |
-| `na_in_range` | Both measured rates sit inside that range | REPORT.md | [figures.py#L373](src/figures.py#L373) |
-| `na_lo` | 1 | README.md, REPORT.md | [figures.py#L372](src/figures.py#L372) |
-| `na_mix_fit` | 35% | REPORT.md | [figures.py#L374](src/figures.py#L374) |
-| `na_mix_pool` | 41% | REPORT.md | [figures.py#L374](src/figures.py#L374) |
-| `near_captured_mult` | 205x | FAQ.md, README.md, REPORT.md, THESIS.md, dashboard (no-JS values) | [figures.py#L300](src/figures.py#L300) |
-| `near_holders_mult` | 208x | README.md, REPORT.md, THESIS.md | [figures.py#L300](src/figures.py#L300) |
-| `near_maxdd` | -88% | REPORT.md | [figures.py#L309](src/figures.py#L309) |
-| `near_mcap` | $4.6B | README.md, REPORT.md | [figures.py#L304](src/figures.py#L304) |
-| `near_out_all` | 57,037 | REPORT.md | [figures.py#L260](src/figures.py#L260) |
-| `near_out_share` | 1.3% | REPORT.md | [figures.py#L260](src/figures.py#L260) |
-| `near_underwater` | 705 | REPORT.md | [figures.py#L309](src/figures.py#L309) |
-| `near_value_at_peer` | $453M | REPORT.md | [figures.py#L304](src/figures.py#L304) |
-| `near_vol` | 103% | REPORT.md | [figures.py#L309](src/figures.py#L309) |
-| `net_growth` | 2.1% | REPORT.md, THESIS.md | [figures.py#L297](src/figures.py#L297) |
-| `net_near` | 146k | README.md, REPORT.md | [figures.py#L294](src/figures.py#L294) |
-| `noref_day_nov` | $5.4k | REPORT.md, THESIS.md | [figures.py#L335](src/figures.py#L335) |
-| `noref_day_oct` | $5.2k | REPORT.md, THESIS.md | [figures.py#L335](src/figures.py#L335) |
-| `noref_near` | 39% | REPORT.md | [figures.py#L325](src/figures.py#L325) |
-| `noref_share_nov` | 49% | REPORT.md | [figures.py#L336](src/figures.py#L336) |
-| `numbers_n` | 569 | README.md | [figures.py#L709](src/figures.py#L709) |
-| `oc_bps_nov` | 2.9 | REPORT.md, dashboard (no-JS values) | [figures.py#L331](src/figures.py#L331) |
-| `oc_bps_nov_ex` | 2.9 | REPORT.md | [figures.py#L332](src/figures.py#L332) |
-| `oc_bps_oct` | 4.6 | REPORT.md, dashboard (no-JS values) | [figures.py#L331](src/figures.py#L331) |
-| `oc_bps_oct_ex` | 3.7 | REPORT.md | [figures.py#L332](src/figures.py#L332) |
-| `oc_from` | 2026-10-14 | README.md, REPORT.md, dashboard (no-JS values) | [figures.py#L321](src/figures.py#L321) |
-| `oc_integrators_keep` | 92% | README.md, REPORT.md, THESIS.md | [figures.py#L322](src/figures.py#L322) |
-| `oc_share_vol` | 28% | README.md, dashboard (no-JS values) | [figures.py#L760](src/figures.py#L760) |
-| `oc_swaps` | 2.7M | README.md, REPORT.md | [figures.py#L321](src/figures.py#L321) |
-| `oc_swaps_30` | 512k | README.md, REPORT.md | [figures.py#L321](src/figures.py#L321) |
+| `mcap_date` | 2026-11-13 | README.md, THESIS.md | [figures.py#L308](src/figures.py#L308) |
+| `na_date` | 2026-11-30 | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L381](src/figures.py#L381) |
+| `na_hi` | 20 | README.md, REPORT.md, THESIS.md | [figures.py#L381](src/figures.py#L381) |
+| `na_in_range` | Both measured rates sit inside that range | REPORT.md | [figures.py#L382](src/figures.py#L382) |
+| `na_lo` | 1 | README.md, REPORT.md, THESIS.md | [figures.py#L381](src/figures.py#L381) |
+| `na_mix_fit` | 35% | REPORT.md | [figures.py#L383](src/figures.py#L383) |
+| `na_mix_pool` | 41% | REPORT.md | [figures.py#L383](src/figures.py#L383) |
+| `near_captured_mult` | 205x | FAQ.md, README.md, REPORT.md, THESIS.md, dashboard (no-JS values) | [figures.py#L305](src/figures.py#L305) |
+| `near_holders_mult` | 208x | README.md, REPORT.md, THESIS.md | [figures.py#L305](src/figures.py#L305) |
+| `near_maxdd` | -88% | REPORT.md | [figures.py#L314](src/figures.py#L314) |
+| `near_mcap` | $4.6B | README.md, REPORT.md | [figures.py#L309](src/figures.py#L309) |
+| `near_out_all` | 57,037 | REPORT.md | [figures.py#L265](src/figures.py#L265) |
+| `near_out_share` | 1.3% | REPORT.md | [figures.py#L265](src/figures.py#L265) |
+| `near_underwater` | 705 | REPORT.md | [figures.py#L314](src/figures.py#L314) |
+| `near_value_at_peer` | $453M | REPORT.md | [figures.py#L309](src/figures.py#L309) |
+| `near_vol` | 103% | REPORT.md | [figures.py#L314](src/figures.py#L314) |
+| `net_growth` | 2.1% | REPORT.md, THESIS.md | [figures.py#L302](src/figures.py#L302) |
+| `net_near` | 146k | README.md, REPORT.md | [figures.py#L299](src/figures.py#L299) |
+| `noref_day_nov` | $5.4k | REPORT.md, THESIS.md | [figures.py#L340](src/figures.py#L340) |
+| `noref_day_oct` | $5.2k | REPORT.md, THESIS.md | [figures.py#L340](src/figures.py#L340) |
+| `noref_near` | 39% | REPORT.md | [figures.py#L330](src/figures.py#L330) |
+| `noref_share_nov` | 49% | REPORT.md | [figures.py#L341](src/figures.py#L341) |
+| `numbers_n` | 571 | README.md | [figures.py#L720](src/figures.py#L720) |
+| `oc_bps_nov` | 2.9 | REPORT.md, dashboard (no-JS values) | [figures.py#L336](src/figures.py#L336) |
+| `oc_bps_nov_ex` | 2.9 | REPORT.md | [figures.py#L337](src/figures.py#L337) |
+| `oc_bps_oct` | 4.6 | REPORT.md, dashboard (no-JS values) | [figures.py#L336](src/figures.py#L336) |
+| `oc_bps_oct_ex` | 3.7 | REPORT.md | [figures.py#L337](src/figures.py#L337) |
+| `oc_from` | 2026-10-14 | README.md, REPORT.md, dashboard (no-JS values) | [figures.py#L326](src/figures.py#L326) |
+| `oc_integrators_keep` | 92% | README.md, REPORT.md, THESIS.md | [figures.py#L327](src/figures.py#L327) |
+| `oc_share_vol` | 28% | README.md, dashboard (no-JS values) | [figures.py#L771](src/figures.py#L771) |
+| `oc_swaps` | 2.7M | README.md, REPORT.md | [figures.py#L326](src/figures.py#L326) |
+| `oc_swaps_30` | 512k | README.md, REPORT.md | [figures.py#L326](src/figures.py#L326) |
 | `oc_table` | (table) | REPORT.md | src/figures.py |
-| `oc_to` | 2026-11-12 | README.md, REPORT.md, THESIS.md, dashboard (no-JS values) | [figures.py#L321](src/figures.py#L321) |
-| `oc_vol_nov` | $38M | REPORT.md | [figures.py#L339](src/figures.py#L339) |
-| `oc_vol_oct` | $32M | REPORT.md | [figures.py#L339](src/figures.py#L339) |
-| `offset_month_max` | 25% | REPORT.md | [figures.py#L267](src/figures.py#L267) |
-| `offset_month_min` | 7% | REPORT.md | [figures.py#L267](src/figures.py#L267) |
-| `offset_official` | 16.3% | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L263](src/figures.py#L263) |
-| `offset_per100` | 15 | REPORT.md | [figures.py#L264](src/figures.py#L264) |
-| `offset_per100_official` | 16 | REPORT.md | [figures.py#L264](src/figures.py#L264) |
-| `offset_rebuilt` | 14.8% | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L263](src/figures.py#L263) |
-| `offset_window` | February 2026 to October 2026 | README.md | [figures.py#L302](src/figures.py#L302) |
-| `oos_actual` | $355k | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L295](src/figures.py#L295) |
-| `oos_conf_share` | 89% | REPORT.md | [figures.py#L296](src/figures.py#L296) |
-| `oos_pred` | $901k | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L295](src/figures.py#L295) |
-| `oos_pred_fd` | $475k | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L295](src/figures.py#L295) |
-| `oq_bb_band` | 7.0–8.8 | FAQ.md, REPORT.md, THESIS.md | [figures.py#L362](src/figures.py#L362) |
-| `oq_bb_conf` | 7.6 | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L362](src/figures.py#L362) |
-| `oq_bb_corr` | 0.97 | REPORT.md | [figures.py#L363](src/figures.py#L363) |
-| `oq_bb_corr_pub` | 0.19 | REPORT.md | [figures.py#L364](src/figures.py#L364) |
-| `oq_bb_fd` | 5.3 | REPORT.md, THESIS.md | [figures.py#L363](src/figures.py#L363) |
-| `oq_bb_loo` | 7.4–8.1 | REPORT.md | [figures.py#L362](src/figures.py#L362) |
-| `oq_bb_pub` | 0.7 | REPORT.md | [figures.py#L363](src/figures.py#L363) |
-| `oq_fe_conf` | 3.4 | FAQ.md, REPORT.md | [figures.py#L364](src/figures.py#L364) |
-| `oq_fe_fd` | 0.3 | FAQ.md, REPORT.md | [figures.py#L364](src/figures.py#L364) |
-| `oq_gap_all` | 20% | REPORT.md | [figures.py#L368](src/figures.py#L368) |
-| `oq_gap_all_ex` | 8.2% | REPORT.md | [figures.py#L369](src/figures.py#L369) |
-| `oq_gap_d30` | 9% | REPORT.md | [figures.py#L367](src/figures.py#L367) |
-| `oq_gap_d30_ex` | -2.9% | REPORT.md, THESIS.md | [figures.py#L368](src/figures.py#L368) |
-| `oq_gap_d7` | 6% | REPORT.md | [figures.py#L369](src/figures.py#L369) |
-| `oq_gap_d7_ex` | -5.6% | REPORT.md | [figures.py#L370](src/figures.py#L370) |
-| `oq_gap_ytd` | 18% | REPORT.md | [figures.py#L366](src/figures.py#L366) |
-| `oq_gap_ytd_ex` | 4.5% | README.md, REPORT.md, THESIS.md | [figures.py#L367](src/figures.py#L367) |
-| `oq_held_all` | $1.98M | REPORT.md | [figures.py#L377](src/figures.py#L377) |
-| `oq_held_ytd` | $1.58M | REPORT.md | [figures.py#L377](src/figures.py#L377) |
-| `oq_qi_share` | 11% | REPORT.md, THESIS.md | [figures.py#L366](src/figures.py#L366) |
-| `oq_qi_ytd_usd` | $1.18M | REPORT.md | [figures.py#L370](src/figures.py#L370) |
-| `oq_weeks` | 13 | REPORT.md | [figures.py#L365](src/figures.py#L365) |
+| `oc_to` | 2026-11-12 | README.md, REPORT.md, THESIS.md, dashboard (no-JS values) | [figures.py#L326](src/figures.py#L326) |
+| `oc_vol_nov` | $38M | REPORT.md | [figures.py#L344](src/figures.py#L344) |
+| `oc_vol_oct` | $32M | REPORT.md | [figures.py#L344](src/figures.py#L344) |
+| `offset_month_max` | 25% | REPORT.md | [figures.py#L272](src/figures.py#L272) |
+| `offset_month_min` | 7% | REPORT.md | [figures.py#L272](src/figures.py#L272) |
+| `offset_official` | 16.3% | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L268](src/figures.py#L268) |
+| `offset_per100` | 15 | REPORT.md | [figures.py#L269](src/figures.py#L269) |
+| `offset_per100_official` | 16 | REPORT.md | [figures.py#L269](src/figures.py#L269) |
+| `offset_rebuilt` | 14.8% | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L268](src/figures.py#L268) |
+| `offset_window` | February 2026 to October 2026 | README.md | [figures.py#L307](src/figures.py#L307) |
+| `oos_actual` | $355k | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L300](src/figures.py#L300) |
+| `oos_conf_share` | 89% | REPORT.md | [figures.py#L301](src/figures.py#L301) |
+| `oos_pred` | $901k | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L300](src/figures.py#L300) |
+| `oos_pred_fd` | $475k | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L300](src/figures.py#L300) |
+| `oq_bb_band` | 7.0–8.8 | FAQ.md, REPORT.md, THESIS.md | [figures.py#L367](src/figures.py#L367) |
+| `oq_bb_conf` | 7.6 | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L367](src/figures.py#L367) |
+| `oq_bb_corr` | 0.97 | REPORT.md | [figures.py#L368](src/figures.py#L368) |
+| `oq_bb_corr_pub` | 0.19 | REPORT.md | [figures.py#L369](src/figures.py#L369) |
+| `oq_bb_fd` | 5.3 | REPORT.md, THESIS.md | [figures.py#L368](src/figures.py#L368) |
+| `oq_bb_loo` | 7.4–8.1 | REPORT.md | [figures.py#L367](src/figures.py#L367) |
+| `oq_bb_pub` | 0.7 | REPORT.md | [figures.py#L368](src/figures.py#L368) |
+| `oq_fe_conf` | 3.4 | FAQ.md, REPORT.md | [figures.py#L369](src/figures.py#L369) |
+| `oq_fe_fd` | 0.3 | FAQ.md, REPORT.md | [figures.py#L369](src/figures.py#L369) |
+| `oq_gap_all_ex_s` | +8.2% | REPORT.md | [figures.py#L373](src/figures.py#L373) |
+| `oq_gap_all_s` | +20% | REPORT.md | [figures.py#L373](src/figures.py#L373) |
+| `oq_gap_d30_ex` | -2.9% | THESIS.md | [figures.py#L373](src/figures.py#L373) |
+| `oq_gap_d30_ex_s` | −2.9% | REPORT.md | [figures.py#L372](src/figures.py#L372) |
+| `oq_gap_d30_s` | +9% | REPORT.md | [figures.py#L372](src/figures.py#L372) |
+| `oq_gap_d7_ex_s` | −5.6% | REPORT.md | [figures.py#L372](src/figures.py#L372) |
+| `oq_gap_d7_s` | +6% | REPORT.md | [figures.py#L372](src/figures.py#L372) |
+| `oq_gap_ytd_ex` | 4.5% | README.md, THESIS.md | [figures.py#L372](src/figures.py#L372) |
+| `oq_gap_ytd_ex_s` | +4.5% | REPORT.md | [figures.py#L371](src/figures.py#L371) |
+| `oq_gap_ytd_s` | +18% | REPORT.md | [figures.py#L371](src/figures.py#L371) |
+| `oq_held_all` | $1.98M | REPORT.md | [figures.py#L388](src/figures.py#L388) |
+| `oq_held_ytd` | $1.58M | REPORT.md | [figures.py#L388](src/figures.py#L388) |
+| `oq_qi_share` | 11% | REPORT.md, THESIS.md | [figures.py#L371](src/figures.py#L371) |
+| `oq_qi_ytd_usd` | $1.18M | REPORT.md | [figures.py#L375](src/figures.py#L375) |
+| `oq_weeks` | 13 | REPORT.md | [figures.py#L370](src/figures.py#L370) |
 | `outputs_n` | 58 | README.md | src/figures.py |
 | `p1_so_far` | 4.1 bps, 11-01 to 11-12 | README.md, dashboard (no-JS values) | src/figures.py |
 | `p2_so_far` | 137.9M USD on 2026-11-12 | README.md, dashboard (no-JS values) | src/figures.py |
 | `p3_so_far` | passed, in its timelock (no veto so far) | README.md, dashboard (no-JS values) | src/figures.py |
-| `peers_iqr` | 6–27x | REPORT.md | [figures.py#L301](src/figures.py#L301) |
-| `peers_median` | 20x | REPORT.md, THESIS.md | [figures.py#L301](src/figures.py#L301) |
-| `peers_n` | 12 | REPORT.md | [figures.py#L301](src/figures.py#L301) |
-| `pool_bps` | 8.8 | README.md, REPORT.md | [figures.py#L614](src/figures.py#L614) |
-| `pool_rest_bps` | 2.0 | README.md, REPORT.md | [figures.py#L614](src/figures.py#L614) |
-| `pool_share_aug` | 46% | REPORT.md | [figures.py#L612](src/figures.py#L612) |
-| `pool_share_jun` | 0% | README.md, REPORT.md | [figures.py#L612](src/figures.py#L612) |
-| `pool_share_late` | 73% | README.md | [figures.py#L613](src/figures.py#L613) |
-| `pool_share_oct` | 70% | README.md, REPORT.md | [figures.py#L613](src/figures.py#L613) |
-| `premium_range` | 5.5–11 | REPORT.md, THESIS.md | [figures.py#L286](src/figures.py#L286) |
-| `price_at_peer` | $0.33 | README.md, REPORT.md, THESIS.md | [figures.py#L304](src/figures.py#L304) |
-| `price_date` | 2026-11-13 | README.md | [figures.py#L304](src/figures.py#L304) |
-| `price_now` | $3.42 | README.md, REPORT.md, THESIS.md | [figures.py#L304](src/figures.py#L304) |
+| `peers_iqr` | 6–27x | REPORT.md | [figures.py#L306](src/figures.py#L306) |
+| `peers_median` | 20x | REPORT.md, THESIS.md | [figures.py#L306](src/figures.py#L306) |
+| `peers_n` | 12 | REPORT.md | [figures.py#L306](src/figures.py#L306) |
+| `pool_bps` | 8.8 | README.md, REPORT.md | [figures.py#L625](src/figures.py#L625) |
+| `pool_rest_bps` | 2.0 | README.md, REPORT.md | [figures.py#L625](src/figures.py#L625) |
+| `pool_share_aug` | 46% | REPORT.md | [figures.py#L623](src/figures.py#L623) |
+| `pool_share_jun` | 0% | README.md, REPORT.md | [figures.py#L623](src/figures.py#L623) |
+| `pool_share_late` | 73% | README.md | [figures.py#L624](src/figures.py#L624) |
+| `pool_share_oct` | 70% | README.md, REPORT.md | [figures.py#L624](src/figures.py#L624) |
+| `premium_range` | 5.5–11 | REPORT.md, THESIS.md | [figures.py#L291](src/figures.py#L291) |
+| `price_at_peer` | $0.33 | README.md, REPORT.md, THESIS.md | [figures.py#L309](src/figures.py#L309) |
+| `price_date` | 2026-11-13 | README.md | [figures.py#L309](src/figures.py#L309) |
+| `price_now` | $3.42 | README.md, REPORT.md, THESIS.md | [figures.py#L309](src/figures.py#L309) |
 | `public_claims_close` | 6 | README.md, REPORT.md | src/figures.py |
 | `public_claims_fail` | 9 | README.md, REPORT.md | src/figures.py |
 | `public_claims_n` | 33 | README.md, REPORT.md, dashboard (no-JS values) | src/figures.py |
 | `public_claims_survive` | 18 | README.md, REPORT.md | src/figures.py |
 | `public_claims_table` | (table) | REPORT.md | src/figures.py |
-| `public_range` | 1–3 | REPORT.md, THESIS.md | [figures.py#L286](src/figures.py#L286) |
-| `py_growth` | 11% | dashboard (no-JS values) | [figures.py#L482](src/figures.py#L482) |
-| `py_months` | 13 | dashboard (no-JS values) | [figures.py#L483](src/figures.py#L483) |
-| `py_mult` | 4.1x | dashboard (no-JS values) | [figures.py#L482](src/figures.py#L482) |
-| `py_need` | $516.5M | dashboard (no-JS values) | [figures.py#L482](src/figures.py#L482) |
-| `py_take` | 4.9 | dashboard (no-JS values) | [figures.py#L483](src/figures.py#L483) |
-| `q_heavy_n` | 140 | REPORT.md | [figures.py#L355](src/figures.py#L355) |
-| `q_heavy_rev` | 14% | REPORT.md | [figures.py#L356](src/figures.py#L356) |
-| `q_heavy_vol` | 18% | REPORT.md | [figures.py#L355](src/figures.py#L355) |
-| `q_hhi` | 93 | REPORT.md | [figures.py#L358](src/figures.py#L358) |
-| `q_one_swap` | 78% | FAQ.md, REPORT.md | [figures.py#L354](src/figures.py#L354) |
-| `q_rt_ref` | 79% | REPORT.md | [figures.py#L357](src/figures.py#L357) |
-| `q_rt_rev` | 1.3% | FAQ.md, REPORT.md | [figures.py#L357](src/figures.py#L357) |
-| `q_rt_vol` | 2.9% | FAQ.md, README.md, REPORT.md, dashboard (no-JS values) | [figures.py#L356](src/figures.py#L356) |
-| `q_senders` | 235k | FAQ.md, REPORT.md, dashboard (no-JS values) | [figures.py#L354](src/figures.py#L354) |
-| `q_top10` | 19% | FAQ.md, REPORT.md, dashboard (no-JS values) | [figures.py#L354](src/figures.py#L354) |
-| `q_top100` | 34% | REPORT.md | [figures.py#L355](src/figures.py#L355) |
-| `q_with_sender` | 86% | REPORT.md | [figures.py#L358](src/figures.py#L358) |
-| `qr_best_share` | 52% | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L593](src/figures.py#L593) |
-| `qr_c_btc` | +8.5 bps | FAQ.md, REPORT.md, THESIS.md | [figures.py#L597](src/figures.py#L597) |
-| `qr_c_l1l2` | −1.2 bps | FAQ.md, REPORT.md, THESIS.md | [figures.py#L595](src/figures.py#L595) |
-| `qr_c_l2` | −0.3 bps | REPORT.md | [figures.py#L595](src/figures.py#L595) |
-| `qr_c_sol` | +4.5 bps | FAQ.md, REPORT.md, THESIS.md | [figures.py#L596](src/figures.py#L596) |
-| `qr_c_xasset` | +1.8 bps | REPORT.md | [figures.py#L596](src/figures.py#L596) |
-| `qr_ex_lifi_median` | −14.7 bps | REPORT.md | [figures.py#L594](src/figures.py#L594) |
-| `qr_first` | 2026-11-14 01:00 | REPORT.md | [figures.py#L592](src/figures.py#L592) |
-| `qr_last` | 2026-11-14 10:25 | REPORT.md | [figures.py#L593](src/figures.py#L593) |
-| `qr_median` | +0.1 bps | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L594](src/figures.py#L594) |
-| `qr_rounds` | 5 | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L592](src/figures.py#L592) |
-| `qr_swaps` | 48 | FAQ.md, REPORT.md, THESIS.md | [figures.py#L592](src/figures.py#L592) |
-| `r30_annual` | $22.6M | README.md | [figures.py#L303](src/figures.py#L303) |
-| `r30_from` | 2026-10-14 | README.md, THESIS.md | [figures.py#L303](src/figures.py#L303) |
-| `r30_to` | 2026-11-12 | README.md, THESIS.md | [figures.py#L303](src/figures.py#L303) |
-| `rc_abs` | 0.31 | README.md | [figures.py#L461](src/figures.py#L461) |
-| `rc_block` | 224,358,585 | REPORT.md | [figures.py#L461](src/figures.py#L461) |
-| `rc_calls` | 13 | REPORT.md | [figures.py#L461](src/figures.py#L461) |
-| `rc_gap` | −0.31 | README.md, REPORT.md | [figures.py#L460](src/figures.py#L460) |
-| `rc_onchain` | 2,274,592.78 | REPORT.md | [figures.py#L460](src/figures.py#L460) |
-| `rc_rebuilt` | 2,274,593.09 | REPORT.md | [figures.py#L460](src/figures.py#L460) |
-| `rc_receipts` | 3,393 | README.md, REPORT.md | [figures.py#L461](src/figures.py#L461) |
-| `rev_end` | 2026-11-12 | REPORT.md | [figures.py#L256](src/figures.py#L256) |
-| `rev_gap` | 0.8% | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L256](src/figures.py#L256) |
-| `rev_llama` | $8.15M | FAQ.md | [figures.py#L255](src/figures.py#L255) |
-| `rev_llama_exact` | $8,149,355 | README.md, REPORT.md, THESIS.md | [figures.py#L257](src/figures.py#L257) |
-| `rev_month_band` | -5% to +4% | REPORT.md | [figures.py#L258](src/figures.py#L258) |
+| `public_range` | 1–3 | REPORT.md, THESIS.md | [figures.py#L291](src/figures.py#L291) |
+| `py_growth` | 11% | dashboard (no-JS values) | [figures.py#L493](src/figures.py#L493) |
+| `py_months` | 13 | dashboard (no-JS values) | [figures.py#L494](src/figures.py#L494) |
+| `py_mult` | 4.1x | dashboard (no-JS values) | [figures.py#L493](src/figures.py#L493) |
+| `py_need` | $516.5M | dashboard (no-JS values) | [figures.py#L493](src/figures.py#L493) |
+| `py_take` | 4.9 | dashboard (no-JS values) | [figures.py#L494](src/figures.py#L494) |
+| `q_heavy_n` | 140 | REPORT.md | [figures.py#L360](src/figures.py#L360) |
+| `q_heavy_rev` | 14% | REPORT.md | [figures.py#L361](src/figures.py#L361) |
+| `q_heavy_vol` | 18% | REPORT.md | [figures.py#L360](src/figures.py#L360) |
+| `q_hhi` | 93 | REPORT.md | [figures.py#L363](src/figures.py#L363) |
+| `q_one_swap` | 78% | FAQ.md, REPORT.md | [figures.py#L359](src/figures.py#L359) |
+| `q_rt_ref` | 79% | REPORT.md | [figures.py#L362](src/figures.py#L362) |
+| `q_rt_rev` | 1.3% | FAQ.md, REPORT.md | [figures.py#L362](src/figures.py#L362) |
+| `q_rt_vol` | 2.9% | FAQ.md, README.md, REPORT.md, dashboard (no-JS values) | [figures.py#L361](src/figures.py#L361) |
+| `q_senders` | 235k | FAQ.md, REPORT.md, dashboard (no-JS values) | [figures.py#L359](src/figures.py#L359) |
+| `q_top10` | 19% | FAQ.md, REPORT.md, dashboard (no-JS values) | [figures.py#L359](src/figures.py#L359) |
+| `q_top100` | 34% | REPORT.md | [figures.py#L360](src/figures.py#L360) |
+| `q_with_sender` | 86% | REPORT.md | [figures.py#L363](src/figures.py#L363) |
+| `qr_best_share` | 52% | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L604](src/figures.py#L604) |
+| `qr_c_btc` | +8.5 bps | FAQ.md, REPORT.md, THESIS.md | [figures.py#L608](src/figures.py#L608) |
+| `qr_c_l1l2` | −1.2 bps | FAQ.md, REPORT.md, THESIS.md | [figures.py#L606](src/figures.py#L606) |
+| `qr_c_l2` | −0.3 bps | REPORT.md | [figures.py#L606](src/figures.py#L606) |
+| `qr_c_sol` | +4.5 bps | FAQ.md, REPORT.md, THESIS.md | [figures.py#L607](src/figures.py#L607) |
+| `qr_c_xasset` | +1.8 bps | REPORT.md | [figures.py#L607](src/figures.py#L607) |
+| `qr_ex_lifi_median` | −14.7 bps | REPORT.md | [figures.py#L605](src/figures.py#L605) |
+| `qr_first` | 2026-11-14 01:00 | REPORT.md | [figures.py#L603](src/figures.py#L603) |
+| `qr_last` | 2026-11-14 10:25 | REPORT.md | [figures.py#L604](src/figures.py#L604) |
+| `qr_median` | +0.1 bps | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L605](src/figures.py#L605) |
+| `qr_rounds` | 5 | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L603](src/figures.py#L603) |
+| `qr_swaps` | 48 | FAQ.md, REPORT.md, THESIS.md | [figures.py#L603](src/figures.py#L603) |
+| `r30_annual` | $22.6M | README.md | [figures.py#L308](src/figures.py#L308) |
+| `r30_from` | 2026-10-14 | README.md, THESIS.md | [figures.py#L308](src/figures.py#L308) |
+| `r30_to` | 2026-11-12 | README.md, THESIS.md | [figures.py#L308](src/figures.py#L308) |
+| `rc_abs` | 0.31 | README.md | [figures.py#L472](src/figures.py#L472) |
+| `rc_block` | 224,358,585 | REPORT.md | [figures.py#L472](src/figures.py#L472) |
+| `rc_calls` | 13 | REPORT.md | [figures.py#L472](src/figures.py#L472) |
+| `rc_gap` | −0.31 | README.md, REPORT.md | [figures.py#L471](src/figures.py#L471) |
+| `rc_onchain` | 2,274,592.78 | REPORT.md | [figures.py#L471](src/figures.py#L471) |
+| `rc_rebuilt` | 2,274,593.09 | REPORT.md | [figures.py#L471](src/figures.py#L471) |
+| `rc_receipts` | 3,393 | README.md, REPORT.md | [figures.py#L472](src/figures.py#L472) |
+| `rev_end` | 2026-11-12 | REPORT.md | [figures.py#L261](src/figures.py#L261) |
+| `rev_gap` | 0.8% | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L261](src/figures.py#L261) |
+| `rev_llama` | $8.15M | FAQ.md | [figures.py#L260](src/figures.py#L260) |
+| `rev_llama_exact` | $8,149,355 | README.md, REPORT.md, THESIS.md | [figures.py#L262](src/figures.py#L262) |
+| `rev_month_band` | -5% to +4% | REPORT.md | [figures.py#L263](src/figures.py#L263) |
 | `rev_nov01_11` | $0.55M | THESIS.md | src/figures.py |
-| `rev_ratio` | 0.992 | REPORT.md | [figures.py#L255](src/figures.py#L255) |
-| `rev_rebuilt` | $8.09M | FAQ.md, REPORT.md, THESIS.md | [figures.py#L255](src/figures.py#L255) |
-| `rev_rebuilt_exact` | $8,087,549 | README.md, REPORT.md, THESIS.md | [figures.py#L257](src/figures.py#L257) |
-| `rob_alt` | 38 | REPORT.md | [figures.py#L544](src/figures.py#L544) |
-| `rob_alt_hold` | 37 | REPORT.md | [figures.py#L544](src/figures.py#L544) |
+| `rev_ratio` | 0.992 | REPORT.md | [figures.py#L260](src/figures.py#L260) |
+| `rev_rebuilt` | $8.09M | FAQ.md, REPORT.md, THESIS.md | [figures.py#L260](src/figures.py#L260) |
+| `rev_rebuilt_exact` | $8,087,549 | README.md, REPORT.md, THESIS.md | [figures.py#L262](src/figures.py#L262) |
+| `rob_alt` | 38 | REPORT.md | [figures.py#L555](src/figures.py#L555) |
+| `rob_alt_hold` | 37 | REPORT.md | [figures.py#L555](src/figures.py#L555) |
 | `rob_be` | 1.07 | REPORT.md | src/figures.py |
 | `rob_be_drop` | 69% | REPORT.md | src/figures.py |
-| `rob_f13_holm` | 0.39 | REPORT.md | [figures.py#L550](src/figures.py#L550) |
-| `rob_f13_single` | 0.28 | REPORT.md | [figures.py#L550](src/figures.py#L550) |
-| `rob_fragile` | F5 | REPORT.md | [figures.py#L545](src/figures.py#L545) |
-| `rob_table` | (table) | REPORT.md | [figures.py#L544](src/figures.py#L544) |
-| `rob_variants` | 49 | README.md | [figures.py#L544](src/figures.py#L544) |
-| `rv_fee_day` | 2026-11-10 | FAQ.md, REPORT.md | [figures.py#L603](src/figures.py#L603) |
-| `rv_fee_factor` | ×185 | FAQ.md, README.md, REPORT.md | [figures.py#L602](src/figures.py#L602) |
-| `rv_fee_first` | $1,611 | FAQ.md, REPORT.md | [figures.py#L603](src/figures.py#L603) |
-| `rv_fee_latest` | $297,452 | FAQ.md, REPORT.md | [figures.py#L603](src/figures.py#L603) |
-| `rv_fee_settle` | 3 | FAQ.md, REPORT.md | [figures.py#L602](src/figures.py#L602) |
-| `rv_first` | 2026-10-29 | FAQ.md, REPORT.md | [figures.py#L601](src/figures.py#L601) |
-| `rv_last` | 2026-11-13 | FAQ.md, REPORT.md | [figures.py#L601](src/figures.py#L601) |
-| `rv_nd_factor` | ×185 | REPORT.md | [figures.py#L607](src/figures.py#L607) |
-| `rv_rb_moved` | 0 | FAQ.md, README.md, REPORT.md | [figures.py#L609](src/figures.py#L609) |
-| `rv_rb_pairs` | 1,143 | FAQ.md, README.md, REPORT.md | [figures.py#L608](src/figures.py#L608) |
-| `rv_rb_snaps` | 5 | FAQ.md, README.md, REPORT.md | [figures.py#L608](src/figures.py#L608) |
-| `rv_rev_max` | 5.8% | REPORT.md | [figures.py#L606](src/figures.py#L606) |
-| `s_be` | 41× | dashboard (no-JS values) | [figures.py#L766](src/figures.py#L766) |
-| `s_bought30` | 543k NEAR at $3.42 | dashboard (no-JS values) | [figures.py#L765](src/figures.py#L765) |
-| `s_iss_rate` | 2.43% a year, on-chain | dashboard (no-JS values) | [figures.py#L767](src/figures.py#L767) |
-| `s_issued30` | 2.6M NEAR | dashboard (no-JS values) | [figures.py#L767](src/figures.py#L767) |
-| `s_per100` | 21 | dashboard (no-JS values) | [figures.py#L764](src/figures.py#L764) |
-| `s_rev30` | $1.86M | dashboard (no-JS values) | [figures.py#L764](src/figures.py#L764) |
-| `s_take` | 4.9 bps | dashboard (no-JS values) | [figures.py#L764](src/figures.py#L764) |
-| `s_vol30` | $3.77B | dashboard (no-JS values) | [figures.py#L765](src/figures.py#L765) |
-| `sc_big` | 64 | REPORT.md | [figures.py#L412](src/figures.py#L412) |
-| `sc_big_near` | 1.0 | REPORT.md | [figures.py#L413](src/figures.py#L413) |
-| `sc_big_rest` | 21 | REPORT.md | [figures.py#L412](src/figures.py#L412) |
-| `sc_cost` | 59 | FAQ.md, REPORT.md, THESIS.md | [figures.py#L389](src/figures.py#L389) |
-| `sc_cost_100` | $0.59 | README.md | [figures.py#L391](src/figures.py#L391) |
-| `sc_flat_hi` | 56 | FAQ.md, README.md, REPORT.md | [figures.py#L411](src/figures.py#L411) |
-| `sc_flat_lo` | 55 | FAQ.md, README.md, REPORT.md | [figures.py#L411](src/figures.py#L411) |
-| `sc_flat_rest` | 6 | REPORT.md | [figures.py#L413](src/figures.py#L413) |
+| `rob_f13_holm` | 0.39 | REPORT.md | [figures.py#L561](src/figures.py#L561) |
+| `rob_f13_single` | 0.28 | REPORT.md | [figures.py#L561](src/figures.py#L561) |
+| `rob_fragile` | F5 | REPORT.md | [figures.py#L556](src/figures.py#L556) |
+| `rob_table` | (table) | REPORT.md | [figures.py#L555](src/figures.py#L555) |
+| `rob_variants` | 49 | README.md | [figures.py#L555](src/figures.py#L555) |
+| `rv_fee_day` | 2026-11-10 | FAQ.md, REPORT.md | [figures.py#L614](src/figures.py#L614) |
+| `rv_fee_factor` | ×185 | FAQ.md, README.md, REPORT.md | [figures.py#L613](src/figures.py#L613) |
+| `rv_fee_first` | $1,611 | FAQ.md, REPORT.md | [figures.py#L614](src/figures.py#L614) |
+| `rv_fee_latest` | $297,452 | FAQ.md, REPORT.md | [figures.py#L614](src/figures.py#L614) |
+| `rv_fee_settle` | 3 | FAQ.md, REPORT.md | [figures.py#L613](src/figures.py#L613) |
+| `rv_first` | 2026-10-29 | FAQ.md, REPORT.md | [figures.py#L612](src/figures.py#L612) |
+| `rv_last` | 2026-11-13 | FAQ.md, REPORT.md | [figures.py#L612](src/figures.py#L612) |
+| `rv_nd_factor` | ×185 | REPORT.md | [figures.py#L618](src/figures.py#L618) |
+| `rv_rb_moved` | 0 | FAQ.md, README.md, REPORT.md | [figures.py#L620](src/figures.py#L620) |
+| `rv_rb_pairs` | 1,143 | FAQ.md, README.md, REPORT.md | [figures.py#L619](src/figures.py#L619) |
+| `rv_rb_snaps` | 5 | FAQ.md, README.md, REPORT.md | [figures.py#L619](src/figures.py#L619) |
+| `rv_rev_max` | 5.8% | REPORT.md | [figures.py#L617](src/figures.py#L617) |
+| `s_be` | 41× | dashboard (no-JS values) | [figures.py#L777](src/figures.py#L777) |
+| `s_bought30` | 543k NEAR at $3.42 | dashboard (no-JS values) | [figures.py#L776](src/figures.py#L776) |
+| `s_iss_rate` | 2.43% a year, on-chain | dashboard (no-JS values) | [figures.py#L778](src/figures.py#L778) |
+| `s_issued30` | 2.6M NEAR | dashboard (no-JS values) | [figures.py#L778](src/figures.py#L778) |
+| `s_per100` | 21 | dashboard (no-JS values) | [figures.py#L775](src/figures.py#L775) |
+| `s_rev30` | $1.86M | dashboard (no-JS values) | [figures.py#L775](src/figures.py#L775) |
+| `s_take` | 4.9 bps | dashboard (no-JS values) | [figures.py#L775](src/figures.py#L775) |
+| `s_vol30` | $3.77B | dashboard (no-JS values) | [figures.py#L776](src/figures.py#L776) |
+| `sc_big` | 64 | REPORT.md | [figures.py#L423](src/figures.py#L423) |
+| `sc_big_near` | 1.0 | REPORT.md | [figures.py#L424](src/figures.py#L424) |
+| `sc_big_rest` | 21 | REPORT.md | [figures.py#L423](src/figures.py#L423) |
+| `sc_cost` | 59 | FAQ.md, REPORT.md, THESIS.md | [figures.py#L400](src/figures.py#L400) |
+| `sc_cost_100` | $0.59 | README.md | [figures.py#L402](src/figures.py#L402) |
+| `sc_flat_hi` | 56 | FAQ.md, README.md, REPORT.md | [figures.py#L422](src/figures.py#L422) |
+| `sc_flat_lo` | 55 | FAQ.md, README.md, REPORT.md | [figures.py#L422](src/figures.py#L422) |
+| `sc_flat_rest` | 6 | REPORT.md | [figures.py#L424](src/figures.py#L424) |
 | `sc_follow_table` | (table) | README.md | src/figures.py |
-| `sc_from` | 2026-10-14 | FAQ.md, REPORT.md | [figures.py#L389](src/figures.py#L389) |
-| `sc_int` | 43 | FAQ.md, THESIS.md | [figures.py#L390](src/figures.py#L390) |
-| `sc_int_100` | $0.43 | README.md | [figures.py#L391](src/figures.py#L391) |
-| `sc_left` | 0.001% | REPORT.md | [figures.py#L394](src/figures.py#L394) |
-| `sc_near` | 3.8 | FAQ.md, README.md, REPORT.md | [figures.py#L390](src/figures.py#L390) |
-| `sc_near_100` | $0.04 | README.md | [figures.py#L392](src/figures.py#L392) |
-| `sc_near_share` | 6.4% | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L391](src/figures.py#L391) |
-| `sc_rest` | 12 | FAQ.md, THESIS.md | [figures.py#L390](src/figures.py#L390) |
-| `sc_rest_100` | $0.12 | README.md | [figures.py#L392](src/figures.py#L392) |
-| `sc_small` | 220 | FAQ.md | [figures.py#L393](src/figures.py#L393) |
-| `sc_swaps` | 507,526 | FAQ.md, REPORT.md | [figures.py#L389](src/figures.py#L389) |
+| `sc_from` | 2026-10-14 | FAQ.md, REPORT.md | [figures.py#L400](src/figures.py#L400) |
+| `sc_int` | 43 | FAQ.md, THESIS.md | [figures.py#L401](src/figures.py#L401) |
+| `sc_int_100` | $0.43 | README.md | [figures.py#L402](src/figures.py#L402) |
+| `sc_left` | 0.001% | REPORT.md | [figures.py#L405](src/figures.py#L405) |
+| `sc_near` | 3.8 | FAQ.md, README.md, REPORT.md | [figures.py#L401](src/figures.py#L401) |
+| `sc_near_100` | $0.04 | README.md | [figures.py#L403](src/figures.py#L403) |
+| `sc_near_share` | 6.4% | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L402](src/figures.py#L402) |
+| `sc_rest` | 12 | FAQ.md, THESIS.md | [figures.py#L401](src/figures.py#L401) |
+| `sc_rest_100` | $0.12 | README.md | [figures.py#L403](src/figures.py#L403) |
+| `sc_small` | 220 | FAQ.md | [figures.py#L404](src/figures.py#L404) |
+| `sc_swaps` | 507,526 | FAQ.md, REPORT.md | [figures.py#L400](src/figures.py#L400) |
 | `sc_table` | (table) | REPORT.md | src/figures.py |
-| `sc_tiny` | 220 | REPORT.md | [figures.py#L411](src/figures.py#L411) |
-| `sc_to` | 2026-11-12 | FAQ.md, REPORT.md | [figures.py#L389](src/figures.py#L389) |
-| `sepoct_actual` | $3.96M | REPORT.md | [figures.py#L292](src/figures.py#L292) |
-| `sepoct_at_old` | $2.09M | REPORT.md | [figures.py#L292](src/figures.py#L292) |
-| `series_over_wallets` | 21% | FAQ.md, README.md, REPORT.md, THESIS.md, dashboard (no-JS values) | [figures.py#L268](src/figures.py#L268) |
-| `series_ratio_max` | 1.33 | REPORT.md | [figures.py#L268](src/figures.py#L268) |
-| `series_ratio_min` | 1.14 | REPORT.md | [figures.py#L268](src/figures.py#L268) |
-| `series_take_nov` | 4.5 | REPORT.md | [figures.py#L269](src/figures.py#L269) |
-| `series_take_oct` | 6.3 | REPORT.md | [figures.py#L269](src/figures.py#L269) |
-| `sg_best_p` | 0.14 | REPORT.md | [figures.py#L427](src/figures.py#L427) |
-| `sg_best_r` | +0.15 | REPORT.md | [figures.py#L427](src/figures.py#L427) |
-| `sg_bot_drop` | −81% | REPORT.md | [figures.py#L429](src/figures.py#L429) |
-| `sg_bursts` | 5 | REPORT.md | [figures.py#L426](src/figures.py#L426) |
-| `sg_heavy_first` | 76% | REPORT.md | [figures.py#L424](src/figures.py#L424) |
-| `sg_heavy_last` | 79% | REPORT.md, THESIS.md | [figures.py#L424](src/figures.py#L424) |
-| `sg_heavy_n` | 52 | REPORT.md, THESIS.md | [figures.py#L424](src/figures.py#L424) |
-| `sg_light` | 124k | REPORT.md | [figures.py#L425](src/figures.py#L425) |
-| `sg_light_first` | 2.7M | REPORT.md | [figures.py#L425](src/figures.py#L425) |
-| `sg_light_share` | 13% | REPORT.md | [figures.py#L425](src/figures.py#L425) |
-| `sg_non_tg` | 33k | REPORT.md | [figures.py#L430](src/figures.py#L430) |
-| `sg_non_tg_vol_r` | −0.03 | REPORT.md | [figures.py#L432](src/figures.py#L432) |
-| `sg_non_tg_yoy` | −30% | REPORT.md | [figures.py#L431](src/figures.py#L431) |
-| `sg_sig` | 0 | README.md, REPORT.md, THESIS.md | [figures.py#L427](src/figures.py#L427) |
-| `sg_tests` | 24 | README.md, REPORT.md, THESIS.md | [figures.py#L426](src/figures.py#L426) |
-| `sg_tg_share` | 73% | REPORT.md | [figures.py#L430](src/figures.py#L430) |
-| `sg_vol_r` | −0.09 | REPORT.md | [figures.py#L428](src/figures.py#L428) |
-| `sg_yoy` | −69% | REPORT.md, THESIS.md | [figures.py#L426](src/figures.py#L426) |
-| `share_1cs` | 7% | REPORT.md | [figures.py#L259](src/figures.py#L259) |
-| `share_buyback_wallet` | 61% | REPORT.md | [figures.py#L259](src/figures.py#L259) |
-| `share_fefunds` | 32% | REPORT.md | [figures.py#L259](src/figures.py#L259) |
-| `share_not_revenue` | 90% | REPORT.md | [figures.py#L304](src/figures.py#L304) |
-| `sk_fees` | 75% | REPORT.md, THESIS.md | [figures.py#L323](src/figures.py#L323) |
-| `sk_near` | under 0.1% | REPORT.md, THESIS.md | [figures.py#L324](src/figures.py#L324) |
-| `sk_vol` | 39% | REPORT.md | [figures.py#L323](src/figures.py#L323) |
-| `staked` | 45% | REPORT.md | [figures.py#L298](src/figures.py#L298) |
-| `staker_reward` | 5.4% | REPORT.md | [figures.py#L298](src/figures.py#L298) |
-| `take_aug` | 2.2 | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L274](src/figures.py#L274) |
-| `take_last_week` | 3.9 | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L276](src/figures.py#L276) |
-| `take_mayaug` | 2.4 | README.md, THESIS.md | [figures.py#L292](src/figures.py#L292) |
-| `take_nov_llama` | 3.8 | REPORT.md | [figures.py#L277](src/figures.py#L277) |
-| `take_now` | 4.9 | FAQ.md, README.md, REPORT.md | [figures.py#L305](src/figures.py#L305) |
-| `take_oct` | 5.5 | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L274](src/figures.py#L274) |
-| `take_sep` | 3.6 | REPORT.md | [figures.py#L274](src/figures.py#L274) |
-| `tr_captured` | 3.29M | REPORT.md | [figures.py#L512](src/figures.py#L512) |
-| `tr_endow` | 25M | REPORT.md | [figures.py#L510](src/figures.py#L510) |
-| `tr_moved` | 30.17M | REPORT.md, THESIS.md | [figures.py#L509](src/figures.py#L509) |
-| `tr_staked1` | 20.4M | REPORT.md | [figures.py#L509](src/figures.py#L509) |
-| `tr_staked2` | 47.5M | REPORT.md | [figures.py#L511](src/figures.py#L511) |
-| `tr_staked2_day` | 2026-10-07 | REPORT.md | [figures.py#L511](src/figures.py#L511) |
-| `tr_unstaked_day` | 2026-09-16 | REPORT.md | [figures.py#L510](src/figures.py#L510) |
-| `tr_x` | 9 | REPORT.md, THESIS.md | [figures.py#L509](src/figures.py#L509) |
-| `trust_burst_vol` | $27M | REPORT.md | [figures.py#L333](src/figures.py#L333) |
-| `trust_burst_zec` | 99% | REPORT.md | [figures.py#L333](src/figures.py#L333) |
-| `trust_share_oct` | 26% | REPORT.md | [figures.py#L334](src/figures.py#L334) |
-| `tvl_from_peak` | 26% | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L279](src/figures.py#L279) |
-| `tvl_last` | $138M | REPORT.md | [figures.py#L278](src/figures.py#L278) |
-| `tvl_last_date` | 2026-11-12 | REPORT.md | [figures.py#L278](src/figures.py#L278) |
-| `tvl_peak` | $187M | REPORT.md | [figures.py#L278](src/figures.py#L278) |
-| `tvl_peak_date` | 2026-09-27 | REPORT.md | [figures.py#L278](src/figures.py#L278) |
-| `tvl_snap` | $71M | REPORT.md | [figures.py#L280](src/figures.py#L280) |
-| `tvl_snap_30d` | $155M | REPORT.md | [figures.py#L280](src/figures.py#L280) |
-| `uplift` | $1.87M | FAQ.md, REPORT.md | [figures.py#L292](src/figures.py#L292) |
-| `uplift_near` | 479k | REPORT.md | [figures.py#L294](src/figures.py#L294) |
-| `uplift_over_drop1` | 1.35x | REPORT.md | [figures.py#L293](src/figures.py#L293) |
+| `sc_tiny` | 220 | REPORT.md | [figures.py#L422](src/figures.py#L422) |
+| `sc_to` | 2026-11-12 | FAQ.md, REPORT.md | [figures.py#L400](src/figures.py#L400) |
+| `sepoct_actual` | $3.96M | REPORT.md | [figures.py#L297](src/figures.py#L297) |
+| `sepoct_at_old` | $2.09M | REPORT.md | [figures.py#L297](src/figures.py#L297) |
+| `series_over_wallets` | 21% | FAQ.md, README.md, REPORT.md, THESIS.md, dashboard (no-JS values) | [figures.py#L273](src/figures.py#L273) |
+| `series_ratio_max` | 1.33 | REPORT.md | [figures.py#L273](src/figures.py#L273) |
+| `series_ratio_min` | 1.14 | REPORT.md | [figures.py#L273](src/figures.py#L273) |
+| `series_take_nov` | 4.5 | REPORT.md | [figures.py#L274](src/figures.py#L274) |
+| `series_take_oct` | 6.3 | REPORT.md | [figures.py#L274](src/figures.py#L274) |
+| `sg_best_p` | 0.14 | REPORT.md | [figures.py#L438](src/figures.py#L438) |
+| `sg_best_r` | +0.15 | REPORT.md | [figures.py#L438](src/figures.py#L438) |
+| `sg_bot_drop` | −81% | REPORT.md | [figures.py#L440](src/figures.py#L440) |
+| `sg_bursts` | 5 | REPORT.md | [figures.py#L437](src/figures.py#L437) |
+| `sg_heavy_first` | 76% | REPORT.md | [figures.py#L435](src/figures.py#L435) |
+| `sg_heavy_last` | 79% | REPORT.md, THESIS.md | [figures.py#L435](src/figures.py#L435) |
+| `sg_heavy_n` | 52 | REPORT.md, THESIS.md | [figures.py#L435](src/figures.py#L435) |
+| `sg_light` | 124k | REPORT.md | [figures.py#L436](src/figures.py#L436) |
+| `sg_light_first` | 2.7M | REPORT.md | [figures.py#L436](src/figures.py#L436) |
+| `sg_light_share` | 13% | REPORT.md | [figures.py#L436](src/figures.py#L436) |
+| `sg_non_tg` | 33k | REPORT.md | [figures.py#L441](src/figures.py#L441) |
+| `sg_non_tg_vol_r` | −0.03 | REPORT.md | [figures.py#L443](src/figures.py#L443) |
+| `sg_non_tg_yoy` | −30% | REPORT.md | [figures.py#L442](src/figures.py#L442) |
+| `sg_sig` | 0 | README.md, REPORT.md, THESIS.md | [figures.py#L438](src/figures.py#L438) |
+| `sg_tests` | 24 | README.md, REPORT.md, THESIS.md | [figures.py#L437](src/figures.py#L437) |
+| `sg_tg_share` | 73% | REPORT.md | [figures.py#L441](src/figures.py#L441) |
+| `sg_vol_r` | −0.09 | REPORT.md | [figures.py#L439](src/figures.py#L439) |
+| `sg_yoy` | −69% | REPORT.md, THESIS.md | [figures.py#L437](src/figures.py#L437) |
+| `share_1cs` | 7% | REPORT.md | [figures.py#L264](src/figures.py#L264) |
+| `share_buyback_wallet` | 61% | REPORT.md | [figures.py#L264](src/figures.py#L264) |
+| `share_fefunds` | 32% | REPORT.md | [figures.py#L264](src/figures.py#L264) |
+| `share_not_revenue` | 90% | REPORT.md | [figures.py#L309](src/figures.py#L309) |
+| `sk_fees` | 75% | REPORT.md, THESIS.md | [figures.py#L328](src/figures.py#L328) |
+| `sk_near` | under 0.1% | REPORT.md, THESIS.md | [figures.py#L329](src/figures.py#L329) |
+| `sk_vol` | 39% | REPORT.md | [figures.py#L328](src/figures.py#L328) |
+| `staked` | 45% | REPORT.md | [figures.py#L303](src/figures.py#L303) |
+| `staker_reward` | 5.4% | REPORT.md | [figures.py#L303](src/figures.py#L303) |
+| `take_aug` | 2.2 | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L279](src/figures.py#L279) |
+| `take_last_week` | 3.9 | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L281](src/figures.py#L281) |
+| `take_mayaug` | 2.4 | README.md, THESIS.md | [figures.py#L297](src/figures.py#L297) |
+| `take_nov_llama` | 3.8 | REPORT.md | [figures.py#L282](src/figures.py#L282) |
+| `take_now` | 4.9 | FAQ.md, README.md, REPORT.md | [figures.py#L310](src/figures.py#L310) |
+| `take_oct` | 5.5 | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L279](src/figures.py#L279) |
+| `take_sep` | 3.6 | REPORT.md | [figures.py#L279](src/figures.py#L279) |
+| `tr_captured` | 3.29M | REPORT.md | [figures.py#L523](src/figures.py#L523) |
+| `tr_endow` | 25M | REPORT.md | [figures.py#L521](src/figures.py#L521) |
+| `tr_moved` | 30.17M | REPORT.md, THESIS.md | [figures.py#L520](src/figures.py#L520) |
+| `tr_staked1` | 20.4M | REPORT.md | [figures.py#L520](src/figures.py#L520) |
+| `tr_staked2` | 47.5M | REPORT.md | [figures.py#L522](src/figures.py#L522) |
+| `tr_staked2_day` | 2026-10-07 | REPORT.md | [figures.py#L522](src/figures.py#L522) |
+| `tr_unstaked_day` | 2026-09-16 | REPORT.md | [figures.py#L521](src/figures.py#L521) |
+| `tr_x` | 9 | REPORT.md, THESIS.md | [figures.py#L520](src/figures.py#L520) |
+| `trust_burst_vol` | $27M | REPORT.md | [figures.py#L338](src/figures.py#L338) |
+| `trust_burst_zec` | 99% | REPORT.md | [figures.py#L338](src/figures.py#L338) |
+| `trust_share_oct` | 26% | REPORT.md | [figures.py#L339](src/figures.py#L339) |
+| `tvl_from_peak` | 26% | FAQ.md, README.md, REPORT.md, THESIS.md | [figures.py#L284](src/figures.py#L284) |
+| `tvl_last` | $138M | REPORT.md | [figures.py#L283](src/figures.py#L283) |
+| `tvl_last_date` | 2026-11-12 | REPORT.md | [figures.py#L283](src/figures.py#L283) |
+| `tvl_peak` | $187M | REPORT.md | [figures.py#L283](src/figures.py#L283) |
+| `tvl_peak_date` | 2026-09-27 | REPORT.md | [figures.py#L283](src/figures.py#L283) |
+| `tvl_snap` | $71M | REPORT.md | [figures.py#L285](src/figures.py#L285) |
+| `tvl_snap_30d` | $155M | REPORT.md | [figures.py#L285](src/figures.py#L285) |
+| `uplift` | $1.87M | FAQ.md, REPORT.md | [figures.py#L297](src/figures.py#L297) |
+| `uplift_near` | 479k | REPORT.md | [figures.py#L299](src/figures.py#L299) |
+| `uplift_over_drop1` | 1.35x | REPORT.md | [figures.py#L298](src/figures.py#L298) |
 | `vd_c1` | NEAR's take at 5 bps or more | dashboard (no-JS values) | src/figures.py |
 | `vd_c1_now` | 3.9 bps (week ending 08 Nov) | dashboard (no-JS values) | src/figures.py |
 | `vd_c1_rec` | 4 of the last 13 weeks | dashboard (no-JS values) | src/figures.py |
@@ -542,37 +544,37 @@ Each value printed in README, REPORT, THESIS, FAQ and the dashboard's static HTM
 | `vd_q2_why` | take 5.0 bps over the last four weeks against a 5.5 bps monthly pea… | dashboard (no-JS values) | src/figures.py |
 | `vd_q3` | no | dashboard (no-JS values) | src/figures.py |
 | `vd_q3_why` | buybacks cover 21% of new issuance (100% stops supply growing) | dashboard (no-JS values) | src/figures.py |
-| `vd_refute_streak` | 0 | README.md | [figures.py#L471](src/figures.py#L471) |
-| `vd_rule` | constructive if two of the three conditions hold for a quarter | dashboard (no-JS values) | [figures.py#L464](src/figures.py#L464) |
-| `vd_verdict` | not constructive | dashboard (no-JS values) | [figures.py#L464](src/figures.py#L464) |
-| `volume0` | $127M | REPORT.md, THESIS.md | [figures.py#L305](src/figures.py#L305) |
-| `wallets_gap` | 0.16% | FAQ.md, README.md, REPORT.md, THESIS.md, dashboard (no-JS values) | [figures.py#L262](src/figures.py#L262) |
-| `wallets_official` | 4.339M | REPORT.md | [figures.py#L262](src/figures.py#L262) |
-| `wallets_rebuilt` | 4.346M | REPORT.md | [figures.py#L262](src/figures.py#L262) |
-| `wf_1cs` | $550.05k | REPORT.md | [figures.py#L452](src/figures.py#L452) |
-| `wf_1cs_share` | 7% | REPORT.md | [figures.py#L455](src/figures.py#L455) |
-| `wf_bb` | $4.95M | REPORT.md | [figures.py#L453](src/figures.py#L453) |
-| `wf_bb_all` | $5.50M | REPORT.md | [figures.py#L456](src/figures.py#L456) |
-| `wf_bb_all_share` | 67% | README.md, REPORT.md | [figures.py#L457](src/figures.py#L457) |
-| `wf_bb_share` | 61% | REPORT.md | [figures.py#L453](src/figures.py#L453) |
-| `wf_fe` | $2.59M | REPORT.md | [figures.py#L452](src/figures.py#L452) |
-| `wf_fe_share` | 32% | README.md, REPORT.md | [figures.py#L454](src/figures.py#L454) |
-| `wf_gap` | $61.8k | REPORT.md | [figures.py#L451](src/figures.py#L451) |
-| `wf_gap_share` | 0.8% | REPORT.md | [figures.py#L458](src/figures.py#L458) |
-| `wf_llama` | $8.15M | REPORT.md | [figures.py#L451](src/figures.py#L451) |
-| `wf_three` | $8.09M | REPORT.md | [figures.py#L452](src/figures.py#L452) |
-| `wf_to` | 2026-11-12 | REPORT.md | [figures.py#L451](src/figures.py#L451) |
-| `wl_corr0` | 0.97 | REPORT.md | [figures.py#L376](src/figures.py#L376) |
-| `wl_corr1` | 0.69 | REPORT.md | [figures.py#L376](src/figures.py#L376) |
-| `wl_lag0` | 6.4 | REPORT.md | [figures.py#L375](src/figures.py#L375) |
-| `wl_lag1` | 1.5 | REPORT.md | [figures.py#L375](src/figures.py#L375) |
-| `wl_lag1_share` | 19% | REPORT.md | [figures.py#L376](src/figures.py#L376) |
-| `wl_total` | 7.9 | REPORT.md | [figures.py#L375](src/figures.py#L375) |
-| `wl_weeks` | 12 | REPORT.md | [figures.py#L375](src/figures.py#L375) |
-| `yoy_active` | -76% | REPORT.md | [figures.py#L315](src/figures.py#L315) |
-| `yoy_txns` | -85% | REPORT.md, THESIS.md | [figures.py#L315](src/figures.py#L315) |
-| `yoy_vol` | +48% | REPORT.md, THESIS.md | [figures.py#L315](src/figures.py#L315) |
-| `zec_near_nov` | 10% | REPORT.md | [figures.py#L338](src/figures.py#L338) |
-| `zec_near_oct` | 48% | REPORT.md | [figures.py#L338](src/figures.py#L338) |
-| `zec_vol_nov` | 11% | REPORT.md | [figures.py#L337](src/figures.py#L337) |
-| `zec_vol_oct` | 28% | REPORT.md | [figures.py#L337](src/figures.py#L337) |
+| `vd_refute_streak` | 0 | README.md | [figures.py#L482](src/figures.py#L482) |
+| `vd_rule` | constructive if two of the three conditions hold for a quarter | dashboard (no-JS values) | [figures.py#L475](src/figures.py#L475) |
+| `vd_verdict` | not constructive | dashboard (no-JS values) | [figures.py#L475](src/figures.py#L475) |
+| `volume0` | $127M | REPORT.md, THESIS.md | [figures.py#L310](src/figures.py#L310) |
+| `wallets_gap` | 0.16% | FAQ.md, README.md, REPORT.md, THESIS.md, dashboard (no-JS values) | [figures.py#L267](src/figures.py#L267) |
+| `wallets_official` | 4.339M | REPORT.md | [figures.py#L267](src/figures.py#L267) |
+| `wallets_rebuilt` | 4.346M | REPORT.md | [figures.py#L267](src/figures.py#L267) |
+| `wf_1cs` | $550.05k | REPORT.md | [figures.py#L463](src/figures.py#L463) |
+| `wf_1cs_share` | 7% | REPORT.md | [figures.py#L466](src/figures.py#L466) |
+| `wf_bb` | $4.95M | REPORT.md | [figures.py#L464](src/figures.py#L464) |
+| `wf_bb_all` | $5.50M | REPORT.md | [figures.py#L467](src/figures.py#L467) |
+| `wf_bb_all_share` | 67% | README.md, REPORT.md | [figures.py#L468](src/figures.py#L468) |
+| `wf_bb_share` | 61% | REPORT.md | [figures.py#L464](src/figures.py#L464) |
+| `wf_fe` | $2.59M | REPORT.md | [figures.py#L463](src/figures.py#L463) |
+| `wf_fe_share` | 32% | README.md, REPORT.md | [figures.py#L465](src/figures.py#L465) |
+| `wf_gap` | $61.8k | REPORT.md | [figures.py#L462](src/figures.py#L462) |
+| `wf_gap_share` | 0.8% | REPORT.md | [figures.py#L469](src/figures.py#L469) |
+| `wf_llama` | $8.15M | REPORT.md | [figures.py#L462](src/figures.py#L462) |
+| `wf_three` | $8.09M | REPORT.md | [figures.py#L463](src/figures.py#L463) |
+| `wf_to` | 2026-11-12 | REPORT.md | [figures.py#L462](src/figures.py#L462) |
+| `wl_band` | −0.3 to 2.4 | REPORT.md | [figures.py#L386](src/figures.py#L386) |
+| `wl_c01` | 0.61 | REPORT.md | [figures.py#L386](src/figures.py#L386) |
+| `wl_lag0` | 6.4 | REPORT.md | [figures.py#L384](src/figures.py#L384) |
+| `wl_lag1` | 1.5 | REPORT.md | [figures.py#L384](src/figures.py#L384) |
+| `wl_total` | 7.9 | REPORT.md | [figures.py#L384](src/figures.py#L384) |
+| `wl_verdict` | an interval that includes zero, so the lag is not established | REPORT.md | [figures.py#L387](src/figures.py#L387) |
+| `wl_weeks` | 12 | REPORT.md | [figures.py#L384](src/figures.py#L384) |
+| `yoy_active` | -76% | REPORT.md | [figures.py#L320](src/figures.py#L320) |
+| `yoy_txns` | -85% | REPORT.md, THESIS.md | [figures.py#L320](src/figures.py#L320) |
+| `yoy_vol` | +48% | REPORT.md, THESIS.md | [figures.py#L320](src/figures.py#L320) |
+| `zec_near_nov` | 10% | REPORT.md | [figures.py#L343](src/figures.py#L343) |
+| `zec_near_oct` | 48% | REPORT.md | [figures.py#L343](src/figures.py#L343) |
+| `zec_vol_nov` | 11% | REPORT.md | [figures.py#L342](src/figures.py#L342) |
+| `zec_vol_oct` | 28% | REPORT.md | [figures.py#L342](src/figures.py#L342) |

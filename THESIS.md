@@ -51,7 +51,7 @@ NEAR Intents' protocol revenue is real and has grown, but in its current form it
 
 ## What could not be computed, and why
 
-- **The fee on confidential swaps.** Not published, and not answered on three channels (NEAR Discord support, near.com support, the NearBuilders Telegram). Our hypothesis from the data (REPORT section 10): about **7.6 bps**, landing in the buyback multisig (interval 7.0–8.8; 5.3 on week-to-week changes), in line with NEAR's Dune fee table (7.4).
-- **Where NEAR's extra 21% of reported revenue goes.** Not answered either. Our hypothesis (REPORT section 10): mostly **quote-improvement revenue** (11% of what NEAR reports), which does not reach the three wallets; without it the series is within 4.5% of the wallets this year and -2.9% over the last 30 days.
+- **The fee on confidential swaps.** Unanswered by the deadline; NEAR answered on 2026-11-30 (REPORT section 10): there is no single rate, fees go by route (1 to 20 bps in its examples) to dedicated recipient accounts, not to the buyback multisig. Our estimate from the data, about **7.6 bps** reaching the buyback multisig (interval 7.0–8.8; 5.3 on week-to-week changes), is an effective blend of those routes, in line with NEAR's Dune fee table (7.4).
+- **Where NEAR's extra 21% of reported revenue goes.** Still not named. Our hypothesis (REPORT section 10): mostly **quote-improvement revenue** (11% of what NEAR reports), which does not reach the three wallets; without it the series is within 4.5% of the wallets this year and -2.9% over the last 30 days. NEAR's answer (fees held in operators' confidential balances) fits it without confirming it.
 - **Confidential swaps by integrator or asset.** The Explorer API shows only 1Click (public) swaps; Dune's asset tables could not be read consistently (log 26).
 - **Whether NEAR@3.33 caused the growth.** The timing fits; there is no control group, and near.com shipped other products over the same months.

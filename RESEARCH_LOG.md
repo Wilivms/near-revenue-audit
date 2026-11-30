@@ -787,3 +787,14 @@ NEAR answered the questions of REPORT section 10: the 1 pip in `intents.near`'s 
 - Wording corrected: "fees land in public wallets" (README, FAQ) now says they reach the wallets when operators withdraw them. Code: `open_questions.py` gains `near_answer()` and `withdrawal_lag()`, and no longer divides by zero when a window has no wallet inflow (the live refresh's failure mode on 2026-11-24). No finding, prediction or threshold changed; HYPOTHESES.md untouched.
 - **Daily refresh restored.** From 2026-11-24 every scheduled refresh skipped publishing (green, with a warning): NearBlocks moved to its v3 API on 2026-11-22, and v1 now serves only `order=desc`. The 1Click fund has no token transfers, so its snapshot is an empty list, which the fetcher took for "no snapshot" and asked for in ascending order (HTTP 422). An empty snapshot is now walked newest first like any other. NearBlocks' `/v1/charts` is gone (HTTP 410); the lead-lag step keeps its last committed snapshot, as it already did on any fetch failure. A full move to v3 is the next step if v1 is switched off.
 
+
+### 71. Review of entry 70: what NEAR's answer says, and what it does not (2026-11-30)
+
+A second reading of NEAR's two sentences against what entry 70 drew from them. Three claims went further than the answer:
+- **"Withdrawn to the multisig by the recipients' operators."** NEAR said the fees go to dedicated recipient accounts and that what happens next "depends on the operator of the account". It did not say operators move them to the buyback multisig. The `native_withdraw` trail shows money leaving the confidential pool through one-off accounts, not who operates them. Now stated as the reading that fits, not as NEAR's statement.
+- **The one-week lag.** The week-after coefficient (1.5 bps, "19% late") has a bootstrap 90% interval of −0.3 to 2.4 bps: it includes zero. This week's and last week's confidential volumes correlate at 0.61, so twelve weeks cannot separate them. `withdrawal_lag()` now reports the interval and `lag_established` (false); the "19% arrives a week late" sentence is gone.
+- **H-B "confirmed in substance".** NEAR's answer is about the confidential fee layer; it does not mention quote improvement or name an account. Downgraded to "consistent, not confirmed"; the reported-minus-wallets amount is no longer described as "held by operators", since where it sits is not known.
+- NEAR's point that buyback inflows "won't line up with a single bps number" is now set against the data: over 13 weeks they did (correlation 0.97), but the total-revenue fit overshot its first unseen week, partly for that reason.
+- THESIS "What could not be computed" still said both questions were unanswered; it now carries NEAR's answer.
+- Formatting bug: the H-B table hard-coded a "+" before each percentage, so a negative gap printed as "+-5.6%". The table now uses a signed formatter (`sgn()` in `figures.py`).
+No finding, prediction or threshold changed.

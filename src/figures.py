@@ -38,6 +38,11 @@ def spct(x: float) -> str:
     return f"{x * 100:+.0f}%".replace("-", "−")
 
 
+def sgn(x: float, d: int = 0) -> str:
+    """A signed percentage with d decimals, with a real minus sign."""
+    return f"{x * 100:+.{d}f}%".replace("-", "−")
+
+
 def usd(x: float, d: int | None = None) -> str:
     a = abs(x)
     if a >= 1e9:
@@ -368,12 +373,18 @@ def figures() -> dict[str, str]:
               "oq_gap_d30_ex": pct(g["d30"]["without_quote_improvement_over_wallets"] - 1, 1), "oq_gap_all": pct(g["all_time"]["reported_over_wallets"] - 1),
               "oq_gap_all_ex": pct(g["all_time"]["without_quote_improvement_over_wallets"] - 1, 1), "oq_gap_d7": pct(g["d7"]["reported_over_wallets"] - 1),
               "oq_gap_d7_ex": pct(g["d7"]["without_quote_improvement_over_wallets"] - 1, 1), "oq_qi_ytd_usd": usd(g["ytd"]["quote_improvement_usd"])})
+    for w in ("d7", "d30", "ytd", "all_time"):
+        k = "all" if w == "all_time" else w
+        f[f"oq_gap_{k}_s"] = sgn(g[w]["reported_over_wallets"] - 1)
+        f[f"oq_gap_{k}_ex_s"] = sgn(g[w]["without_quote_improvement_over_wallets"] - 1, 1)
     na, wl = oq["near_answer"], oq["withdrawal_lag"]
     f.update({"na_date": na["date"], "na_lo": f"{min(na['route_bps'].values()):g}", "na_hi": f"{max(na['route_bps'].values()):g}",
               "na_in_range": "Both measured rates sit inside that range" if na["all_within_quoted_routes"] else "At least one measured rate falls outside that range",
               "na_mix_fit": pct(na["implied_high_route_share"]["fit_buyback_multisig"]), "na_mix_pool": pct(na["implied_high_route_share"]["measured_pool_payout"]),
               "wl_weeks": str(wl["weeks"]), "wl_lag0": f"{wl['lag0_bps']:.1f}", "wl_lag1": f"{wl['lag1_bps']:.1f}", "wl_total": f"{wl['total_confidential_bps']:.1f}",
               "wl_lag1_share": pct(wl["lag1_share"]), "wl_corr0": f"{wl['corr_by_lag']['0']:.2f}", "wl_corr1": f"{wl['corr_by_lag']['1']:.2f}",
+              "wl_band": f"{wl['lag1_boot_p5']:.1f} to {wl['lag1_boot_p95']:.1f}".replace("-", "−"), "wl_c01": f"{wl['corr_c0_c1']:.2f}",
+              "wl_verdict": "so the lag is measured" if wl["lag_established"] else "an interval that includes zero, so the lag is not established",
               "oq_held_ytd": usd(g["ytd"]["held_outside_wallets_usd"]), "oq_held_all": usd(g["all_time"]["held_outside_wallets_usd"])})
     f["log_n"] = str(len(re.findall(r"^### \d+\.", (ROOT / "RESEARCH_LOG.md").read_text(), re.M)))
     bq = _json("bigquery_crosscheck.json")
