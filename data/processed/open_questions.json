@@ -5,27 +5,57 @@
   "to": "2026-10-26",
   "buyback multisig": {
    "confidential_bps": 7.614333442661089,
-   "public_bps": 0.6509797650051334,
+   "public_bps": 0.650979765005134,
    "first_diff_confidential_bps": 5.259071285040079,
    "first_diff_public_bps": 1.831380924697539,
-   "loo_min": 7.438714308299153,
-   "loo_max": 8.053991727951892,
-   "boot_p5": 7.029799391863344,
+   "loo_min": 7.4387143082991525,
+   "loo_max": 8.05399172795189,
+   "boot_p5": 7.029799391863341,
    "boot_p95": 8.751466529245516,
-   "corr_with_confidential": 0.966728136100914,
-   "corr_with_public": 0.1878542067972768
+   "corr_with_confidential": 0.9667281361009137,
+   "corr_with_public": 0.18785420679727688
   },
   "front-end fund": {
    "confidential_bps": 3.4102485051290317,
-   "public_bps": 0.368285787249842,
-   "first_diff_confidential_bps": 0.253135273371412,
-   "first_diff_public_bps": 1.0305947050363173,
-   "loo_min": 3.237717045065587,
+   "public_bps": 0.3682857872498423,
+   "first_diff_confidential_bps": 0.2531352733714127,
+   "first_diff_public_bps": 1.0305947050363178,
+   "loo_min": 3.2377170450655877,
    "loo_max": 4.115866855566275,
    "boot_p5": 2.650969352746433,
-   "boot_p95": 4.843784173279381,
+   "boot_p95": 4.843784173279382,
    "corr_with_confidential": 0.7502994801031548,
-   "corr_with_public": 0.18197239295282414
+   "corr_with_public": 0.18197239295282433
+  }
+ },
+ "withdrawal_lag": {
+  "weeks": 12,
+  "corr_by_lag": {
+   "0": 0.9667281361009137,
+   "1": 0.688918072807234,
+   "2": 0.701352512725969
+  },
+  "lag0_bps": 6.442533966378937,
+  "lag1_bps": 1.5055841861520298,
+  "public_bps": 0.602821455134851,
+  "total_confidential_bps": 7.9481181525309665,
+  "lag1_share": 0.18942649785252597
+ },
+ "near_answer": {
+  "date": "2026-11-30",
+  "protocol_fee_pips": 1,
+  "route_bps": {
+   "multichain and stable pairs": 1.0,
+   "admin recipient": 20.0
+  },
+  "rates_bps": {
+   "fit_buyback_multisig": 7.614333442661089,
+   "measured_pool_payout": 8.820545816141212
+  },
+  "all_within_quoted_routes": true,
+  "implied_high_route_share": {
+   "fit_buyback_multisig": 0.34812281277163626,
+   "measured_pool_payout": 0.411607674533748
   }
  },
  "revenue_gap": {
@@ -38,6 +68,7 @@
    "quote_improvement_usd": 47920.42991682482,
    "reported_usd": 450678.81560319447,
    "wallets_usd": 426450.94707576215,
+   "held_outside_wallets_usd": 24227.86852743232,
    "reported_over_wallets": 1.0568127909987455,
    "without_quote_improvement_over_wallets": 0.9444424697568246,
    "quote_improvement_share_of_reported": 0.10632944850688729
@@ -50,6 +81,7 @@
    "quote_improvement_usd": 219749.3399620791,
    "reported_usd": 2022093.122391913,
    "wallets_usd": 1856681.6971810544,
+   "held_outside_wallets_usd": 165411.4252108587,
    "reported_over_wallets": 1.0890898130045652,
    "without_quote_improvement_over_wallets": 0.9707338555479271,
    "quote_improvement_share_of_reported": 0.10867419384827336
@@ -62,6 +94,7 @@
    "quote_improvement_usd": 1180487.676172751,
    "reported_usd": 10498965.715918157,
    "wallets_usd": 8918475.340080546,
+   "held_outside_wallets_usd": 1580490.375837611,
    "reported_over_wallets": 1.177215310416874,
    "without_quote_improvement_over_wallets": 1.044851018185497,
    "quote_improvement_share_of_reported": 0.11243847328531968
@@ -74,6 +107,7 @@
    "quote_improvement_usd": 1180577.9997131445,
    "reported_usd": 11790261.613172669,
    "wallets_usd": 9807278.898793174,
+   "held_outside_wallets_usd": 1982982.714379495,
    "reported_over_wallets": 1.2021949956601632,
    "without_quote_improvement_over_wallets": 1.0818172627644034,
    "quote_improvement_share_of_reported": 0.10013162035303304

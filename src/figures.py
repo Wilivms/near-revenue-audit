@@ -368,6 +368,13 @@ def figures() -> dict[str, str]:
               "oq_gap_d30_ex": pct(g["d30"]["without_quote_improvement_over_wallets"] - 1, 1), "oq_gap_all": pct(g["all_time"]["reported_over_wallets"] - 1),
               "oq_gap_all_ex": pct(g["all_time"]["without_quote_improvement_over_wallets"] - 1, 1), "oq_gap_d7": pct(g["d7"]["reported_over_wallets"] - 1),
               "oq_gap_d7_ex": pct(g["d7"]["without_quote_improvement_over_wallets"] - 1, 1), "oq_qi_ytd_usd": usd(g["ytd"]["quote_improvement_usd"])})
+    na, wl = oq["near_answer"], oq["withdrawal_lag"]
+    f.update({"na_date": na["date"], "na_lo": f"{min(na['route_bps'].values()):g}", "na_hi": f"{max(na['route_bps'].values()):g}",
+              "na_in_range": "Both measured rates sit inside that range" if na["all_within_quoted_routes"] else "At least one measured rate falls outside that range",
+              "na_mix_fit": pct(na["implied_high_route_share"]["fit_buyback_multisig"]), "na_mix_pool": pct(na["implied_high_route_share"]["measured_pool_payout"]),
+              "wl_weeks": str(wl["weeks"]), "wl_lag0": f"{wl['lag0_bps']:.1f}", "wl_lag1": f"{wl['lag1_bps']:.1f}", "wl_total": f"{wl['total_confidential_bps']:.1f}",
+              "wl_lag1_share": pct(wl["lag1_share"]), "wl_corr0": f"{wl['corr_by_lag']['0']:.2f}", "wl_corr1": f"{wl['corr_by_lag']['1']:.2f}",
+              "oq_held_ytd": usd(g["ytd"]["held_outside_wallets_usd"]), "oq_held_all": usd(g["all_time"]["held_outside_wallets_usd"])})
     f["log_n"] = str(len(re.findall(r"^### \d+\.", (ROOT / "RESEARCH_LOG.md").read_text(), re.M)))
     bq = _json("bigquery_crosscheck.json")
     f.update({"bq_rev_near": f"{bq['revenue']['near_bigquery'] / 1e6:.3f}M", "bq_rev_gap": "0 (identical to the last digit)" if bq['revenue']['max_monthly_gap'] < 1e-9 else pct(bq['revenue']['max_monthly_gap'], 3),
